@@ -1,9 +1,4 @@
-/**
- * Company facts. Every `null` is a placeholder that must be filled before launch
- * (tracked in PLACEHOLDERS.md). Components omit or mark anything that is null:
- * structured data skips the field, visible UI shows a [PLACEHOLDER] marker.
- * Never fill these with guesses.
- */
+/** Approved public facts. Omit unconfirmed details from the page and its structured data. */
 export type Office = {
   id: string;
   /** message key under `offices.<id>` for the city/label */
@@ -29,7 +24,7 @@ export const site = {
   foundingYear: null as number | null,
   teamSize: null as string | null,
 
-  email: null as string | null,
+  email: 'contact.ioclay@gmail.com',
   phone: null as string | null,
   whatsapp: null as string | null,
 

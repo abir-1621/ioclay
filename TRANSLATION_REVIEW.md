@@ -5,16 +5,16 @@ Status per locale: run `npm run check:i18n` for coverage. Missing keys fall back
 
 | Locale | Language | Drafted so far | Native reviewer | Status |
 |---|---|---|---|---|
-| bn | Bangla | Shell: meta, common, nav, footer, offices, consent, errors | | TODO: native review |
-| ar | Arabic | Shell (as above) | | TODO: native review |
-| de | German | Shell (as above) | | TODO: native review |
-| fr | French | Shell (as above) | | TODO: native review |
-| es | Spanish | Shell (as above) | | TODO: native review |
-| pt | Portuguese (Brazil) | Shell (as above) | | TODO: native review |
-| ja | Japanese | Shell (as above) | | TODO: native review |
-| zh | Chinese (Simplified) | Shell (as above) | | TODO: native review |
+| bn | Bangla | Homepage and shell: meta, common, nav, footer, offices, consent, errors | | TODO: native review |
+| ar | Arabic | Homepage and shell (as above) | | TODO: native review |
+| de | German | Homepage and shell (as above) | | TODO: native review |
+| fr | French | Homepage and shell (as above) | | TODO: native review |
+| es | Spanish | Homepage and shell (as above) | | TODO: native review |
+| pt | Portuguese (Brazil) | Homepage and shell (as above) | | TODO: native review |
+| ja | Japanese | Homepage and shell (as above) | | TODO: native review |
+| zh | Chinese (Simplified) | Homepage and shell (as above) | | TODO: native review |
 
-Page copy (home, services, startups, industries, about, careers, contact, legal) is translated in M6.
+Run `npm run check:home` after the production build to check all current homepage labels. The wider catalog includes draft copy for unpublished pages and is checked separately.
 
 ## Points for reviewers
 

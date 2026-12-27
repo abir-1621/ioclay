@@ -3,10 +3,7 @@
 import { useEffect, useState } from 'react';
 import { Icon } from '@/components/ui/Icon';
 
-export const THEME_STORAGE_KEY = 'ioclay-theme';
-
-/** Inline script for <head>: applies the stored theme before first paint (no flash). Dark is the default. */
-export const themeInitScript = `(function(){try{var t=localStorage.getItem('${THEME_STORAGE_KEY}');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){}})();`;
+import { THEME_STORAGE_KEY } from '@/lib/theme';
 
 type Labels = { theme: string; toLight: string; toDark: string };
 
@@ -39,10 +36,10 @@ export function ThemeToggle({ labels, className = '' }: { labels: Labels; classN
       onClick={toggle}
       aria-label={label}
       title={label}
-      className={`grid size-11 place-items-center rounded-full text-muted transition-colors hover:bg-surface-2 hover:text-fg ${className}`}
+      className={`text-muted hover:bg-surface-2 hover:text-fg grid size-11 place-items-center rounded-full transition-colors ${className}`}
     >
       <Icon name="sun" className="hidden dark:block" />
-      <Icon name="moon" className="hidden light:block" />
+      <Icon name="moon" className="light:block hidden" />
     </button>
   );
 }

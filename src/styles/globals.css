@@ -4,7 +4,7 @@
    ioclay design tokens
    Concept: "binary meets material". A warm-grey stoneware body (the clay) with
    one cobalt glaze for everything you can act on. Muted earth tones carry status.
-   Every text pair below meets WCAG AA (ratios noted where tight).
+   Porcelain is the default canvas for the terracotta and cobalt sculpture.
    ───────────────────────────────────────────────────────────────────────────── */
 
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
@@ -29,7 +29,7 @@
   --cobalt-300: #8fa5ff;
   --cobalt-400: #7b95ff;
   --cobalt-500: #5b7cfa;
-  --cobalt-700: #2b4bc4;
+  --cobalt-700: #2446d6;
   --cobalt-800: #1f3a9e;
 
   /* Script font slot, overridden per locale below */
@@ -37,7 +37,7 @@
 
   /* Layout */
   --container: 1280px;
-  --header-h: 72px;
+  --header-h: clamp(76px, 6.6vw, 102px);
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 20px;
@@ -45,19 +45,18 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Dark theme (default) */
-:root,
+/* Optional dark theme */
 [data-theme='dark'] {
   color-scheme: dark;
-  --bg: #0b0b0a;
-  --surface: var(--stone-950);
-  --surface-2: var(--stone-900);
-  --fg: #f2f0ec; /* 17.3:1 on bg */
-  --muted: var(--stone-400); /* 7.7:1 on bg */
+  --bg: #0e1624;
+  --surface: #192333;
+  --surface-2: #223044;
+  --fg: #f7f5ef;
+  --muted: #bac6d8;
   --clay: var(--stone-500);
   --line: rgb(242 240 236 / 0.1);
   --line-strong: var(--stone-600); /* 4.1:1, non-text UI ≥ 3:1 */
-  --accent: var(--cobalt-500); /* button bg; ink text 5.35:1 */
+  --accent: #a7baff;
   --accent-hover: var(--cobalt-400);
   --accent-ink: #0b0b0a;
   --accent-text: var(--cobalt-300); /* links on bg 8.4:1 */
@@ -69,20 +68,21 @@
   --glaze: var(--cobalt-500);
 }
 
+:root:not([data-theme='dark']),
 [data-theme='light'] {
   color-scheme: light;
-  --bg: var(--stone-50);
+  --bg: #f7f5ef;
   --surface: #ffffff;
   --surface-2: var(--stone-100);
-  --fg: var(--stone-950); /* 16.7:1 */
-  --muted: var(--stone-700); /* 6.5:1 */
+  --fg: #101927;
+  --muted: #435062;
   --clay: var(--stone-500);
   --line: rgb(22 21 20 / 0.12);
   --line-strong: var(--stone-500); /* 3.2:1 non-text */
-  --accent: var(--cobalt-700); /* white text 7.2:1 */
+  --accent: var(--cobalt-700);
   --accent-hover: var(--cobalt-800);
   --accent-ink: #ffffff;
-  --accent-text: var(--cobalt-700); /* 6.6:1 */
+  --accent-text: var(--cobalt-700);
   --focus: var(--cobalt-700);
   --success: #3e6b4c;
   --warning: #8a5f12;

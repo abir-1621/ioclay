@@ -22,3 +22,10 @@ blob-report/
 # misc
 .DS_Store
 *.log
+
+# Local design review materials. Production artwork lives in public/brand.
+/generated_images/
+/prototypes/ioclay-redesign-brief.html
+
+# Local metadata for worktrees that use a separate Git directory
+/.ioclay-history/

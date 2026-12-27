@@ -17,22 +17,15 @@ export function languageAlternates(path = '/', available: readonly Locale[] = lo
   return languages;
 }
 
-export function ogImageUrl(params: { title: string; eyebrow?: string; locale: string }) {
-  const q = new URLSearchParams({ title: params.title, locale: params.locale });
-  if (params.eyebrow) q.set('eyebrow', params.eyebrow);
-  return `${site.url}/api/og?${q.toString()}`;
-}
-
 /**
  * Metadata for a page: unique localized title/description, self-referencing canonical,
- * hreflang alternates, Open Graph and Twitter cards with a generated image.
+ * hreflang alternates, Open Graph and Twitter cards with the binary clay artwork.
  */
 export function pageMetadata({
   locale,
   path,
   title,
   description,
-  eyebrow,
   absoluteTitle = false,
   noindex = false,
   type = 'website',
@@ -43,7 +36,6 @@ export function pageMetadata({
   path: string;
   title: string;
   description: string;
-  eyebrow?: string;
   absoluteTitle?: boolean;
   noindex?: boolean;
   type?: 'website' | 'article';
@@ -52,7 +44,7 @@ export function pageMetadata({
 }): Metadata {
   const meta = localeMeta[locale as Locale] ?? localeMeta.en;
   const url = localeUrl(locale, path);
-  const image = ogImageUrl({ title, eyebrow, locale });
+  const image = `${site.url}/brand/binary-clay.webp`;
   const fullTitle = absoluteTitle ? title : `${title} | ${site.name}`;
   return {
     title: absoluteTitle ? { absolute: title } : title,
@@ -69,7 +61,7 @@ export function pageMetadata({
       description,
       locale: meta.ogLocale,
       alternateLocale: locales.filter((l) => l !== locale).map((l) => localeMeta[l].ogLocale),
-      images: [{ url: image, width: 1200, height: 630, alt: fullTitle }],
+      images: [{ url: image, width: 1402, height: 1122, alt: fullTitle }],
       ...(type === 'article' && publishedTime ? { publishedTime, authors } : {}),
     },
     twitter: {

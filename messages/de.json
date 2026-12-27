@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteDescription": "ioclay entwickelt KI-Systeme, Automatisierung und Startup-Produkte für Unternehmen weltweit. Erfahrenes Engineering aus Bangladesch, in Ihrer Zeitzone.",
+    "siteDescription": "Wir entwickeln individuelle Software, automatisieren Routineaufgaben und betreuen die Systeme, auf die Ihr Team angewiesen ist.",
     "titleSuffix": "ioclay",
     "ogTagline": "Aus 1 und 0 formen wir alles."
   },
@@ -100,6 +100,58 @@
       "body": "Wir wurden benachrichtigt. Bitte versuchen Sie es gleich noch einmal.",
       "retry": "Erneut versuchen",
       "home": "Zur Startseite"
+    }
+  },
+  "landing": {
+    "meta": "Individuelle Software, Automatisierung und IT-Support",
+    "title": "Software, die zu Ihrer Arbeitsweise passt",
+    "end": ".",
+    "intro": "Wir entwickeln individuelle Software, automatisieren Routineaufgaben und betreuen die Systeme, auf die Ihr Team angewiesen ist.",
+    "image": "Eine Eins aus Terrakotta und eine kobaltblaue Null aus Keramik",
+    "explore": "Leistungen ansehen",
+    "talk": "Mit uns sprechen",
+    "contact": "Kontakt",
+    "approach": "So arbeiten wir",
+    "top": "Nach oben",
+    "processTitle": "Vom ersten Gespräch bis zum täglichen Einsatz.",
+    "aboutTitle": "Warum ioclay?",
+    "name": "Das „io“ in unserem Namen steht für 1 und 0, die Bausteine von Software. Ton lässt sich in fast jede Form bringen.",
+    "belief": "Wir sind ein Softwareunternehmen aus Dhaka, Bangladesch. Wir lernen zuerst Ihre Abläufe kennen und passen die Technik daran an.",
+    "question": "Was bremst Ihr Team aus?",
+    "prompt": "Erzählen Sie uns, welche Aufgabe, Anwendung oder welchen Ablauf Sie verbessern möchten.",
+    "copy": "E-Mail kopieren",
+    "copied": "Adresse kopiert",
+    "manual": "Adresse auswählen und kopieren",
+    "software": {
+      "title": "Individuelle Software",
+      "body": "Wenn Tabellen und Standardlösungen an ihre Grenzen stoßen, entwickeln wir Webanwendungen, mobile Apps und interne Werkzeuge für Ihr Team.",
+      "cta": "Software anfragen"
+    },
+    "automation": {
+      "title": "Automatisierung & KI",
+      "body": "Wir verbinden Ihre Anwendungen und automatisieren wiederkehrende Abläufe. Wichtige Entscheidungen bleiben bei Ihrem Team.",
+      "cta": "Automatisierung anfragen"
+    },
+    "support": {
+      "title": "IT-Support",
+      "body": "Wir beheben Störungen, warten Ihre Anwendungen und begleiten Ihr Team bei Veränderungen Ihrer IT.",
+      "cta": "Support anfragen"
+    },
+    "listen": {
+      "title": "Den Bedarf verstehen",
+      "body": "Zeigen Sie uns, wo es hakt. Wir schauen uns gemeinsam an, wer an welchen Schritten beteiligt ist und welche Änderung den größten Unterschied machen würde."
+    },
+    "prototype": {
+      "title": "Die Idee erproben",
+      "body": "Ihr Team testet einen Prototyp mit einer vertrauten Aufgabe. Anhand der Rückmeldungen legen wir die Reihenfolge der nächsten Schritte fest."
+    },
+    "launch": {
+      "title": "Entwickeln und einführen",
+      "body": "Wir binden Ihre bestehenden Systeme an, prüfen Sonderfälle mit Ihrem Team und planen die Einführung gemeinsam."
+    },
+    "care": {
+      "title": "Im Betrieb begleiten",
+      "body": "Wir klären Zuständigkeiten und Kontaktwege für Störungen und stimmen mit Ihnen ab, welche Verbesserungen als Nächstes anstehen."
     }
   }
 }

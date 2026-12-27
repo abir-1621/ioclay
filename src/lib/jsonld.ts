@@ -1,6 +1,5 @@
 import { site, socialLinks, type Office } from '@/config/site';
 import { localeMeta, type Locale } from '@/i18n/locales';
-import { localeUrl } from './seo';
 
 /**
  * Schema.org builders. Fields that are still placeholders (null in config/site.ts) are omitted,
@@ -10,7 +9,9 @@ type Json = Record<string, unknown>;
 
 const compact = <T extends Json>(obj: T): T =>
   Object.fromEntries(
-    Object.entries(obj).filter(([, v]) => v !== null && v !== undefined && !(Array.isArray(v) && v.length === 0)),
+    Object.entries(obj).filter(
+      ([, v]) => v !== null && v !== undefined && !(Array.isArray(v) && v.length === 0),
+    ),
   ) as T;
 
 export const orgId = `${site.url}/#organization`;
@@ -37,7 +38,7 @@ export function organization(description: string): Json {
     name: site.name,
     legalName: site.legalName,
     url: site.url,
-    logo: `${site.url}/brand/ioclay-logo.png`,
+    logo: `${site.url}/brand/io.svg`,
     description,
     foundingDate: site.foundingYear ? String(site.foundingYear) : null,
     email: site.email,
@@ -57,11 +58,6 @@ export function website(locale: string): Json {
     name: site.name,
     inLanguage: localeMeta[locale as Locale]?.hreflang ?? locale,
     publisher: { '@id': orgId },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: { '@type': 'EntryPoint', urlTemplate: `${localeUrl(locale, '/search')}?q={search_term_string}` },
-      'query-input': 'required name=search_term_string',
-    },
   };
 }
 
@@ -75,7 +71,7 @@ export function localBusiness(office: Office, name: string): Json | null {
     name: `${site.name}, ${name}`,
     parentOrganization: { '@id': orgId },
     url: site.url,
-    image: `${site.url}/brand/ioclay-logo.png`,
+    image: `${site.url}/brand/io.svg`,
     address,
     telephone: office.phone,
     email: office.email,
@@ -163,8 +159,18 @@ export function jobPosting(params: {
     datePosted: params.datePosted,
     validThrough: params.validThrough,
     employmentType: params.employmentType,
-    hiringOrganization: { '@type': 'Organization', name: site.name, sameAs: site.url, logo: `${site.url}/brand/ioclay-logo.png` },
-    jobLocation: hq ? { '@type': 'Place', address: postalAddress(hq) ?? { '@type': 'PostalAddress', addressCountry: hq.countryCode } } : null,
+    hiringOrganization: {
+      '@type': 'Organization',
+      name: site.name,
+      sameAs: site.url,
+      logo: `${site.url}/brand/io.svg`,
+    },
+    jobLocation: hq
+      ? {
+          '@type': 'Place',
+          address: postalAddress(hq) ?? { '@type': 'PostalAddress', addressCountry: hq.countryCode },
+        }
+      : null,
     jobLocationType: params.remote ? 'TELECOMMUTE' : null,
     url: params.url,
     directApply: true,

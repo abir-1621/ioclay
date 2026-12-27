@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteDescription": "ioclay crea sistemas de IA, automatización y productos para startups para empresas de todo el mundo. Ingeniería sénior desde Bangladés, en tu zona horaria.",
+    "siteDescription": "Creamos software a medida, automatizamos tareas repetitivas y damos soporte a los sistemas que usa tu equipo.",
     "titleSuffix": "ioclay",
     "ogTagline": "Con unos y ceros, damos forma a todo."
   },
@@ -100,6 +100,58 @@
       "body": "Ya lo sabemos. Inténtalo de nuevo en un momento.",
       "retry": "Reintentar",
       "home": "Ir al inicio"
+    }
+  },
+  "landing": {
+    "meta": "Software a medida, automatización y soporte informático",
+    "title": "Software que se adapta a tu forma de trabajar",
+    "end": ".",
+    "intro": "Creamos software a medida, automatizamos tareas repetitivas y damos soporte a los sistemas que usa tu equipo.",
+    "image": "Un uno de terracota junto a un cero de cerámica azul cobalto",
+    "explore": "Ver servicios",
+    "talk": "Hablemos",
+    "contact": "Contactar",
+    "approach": "Cómo trabajamos",
+    "top": "Volver arriba",
+    "processTitle": "De la primera llamada al uso diario.",
+    "aboutTitle": "¿Por qué ioclay?",
+    "name": "El «io» de nuestro nombre evoca el 1 y el 0 del código binario. La arcilla, «clay» en inglés, puede tomar casi cualquier forma.",
+    "belief": "Somos una empresa de software de Daca, Bangladés. Primero conocemos tu negocio y después adaptamos la tecnología a tu forma de trabajar.",
+    "question": "¿Qué frena a tu equipo?",
+    "prompt": "Cuéntanos qué tarea, herramienta o proceso te gustaría mejorar.",
+    "copy": "Copiar correo",
+    "copied": "Dirección copiada",
+    "manual": "Selecciona y copia la dirección",
+    "software": {
+      "title": "Software a medida",
+      "body": "Cuando las hojas de cálculo y los programas estándar se quedan cortos, creamos aplicaciones web, móviles y herramientas internas para tu equipo.",
+      "cta": "Hablar de software"
+    },
+    "automation": {
+      "title": "Automatización e IA",
+      "body": "Conectamos tus herramientas y automatizamos los pasos repetitivos. Tu equipo mantiene el control de las decisiones importantes.",
+      "cta": "Hablar de automatización"
+    },
+    "support": {
+      "title": "Soporte informático",
+      "body": "Resolvemos incidencias, mantenemos tus aplicaciones y ayudamos a tu equipo a adaptarse a los cambios en tus sistemas.",
+      "cta": "Hablar de soporte"
+    },
+    "listen": {
+      "title": "Entender el problema",
+      "body": "Muéstranos dónde se frena el trabajo. Juntos identificamos los pasos, las personas implicadas y el cambio que más te ayudaría."
+    },
+    "prototype": {
+      "title": "Probar la idea",
+      "body": "Tu equipo prueba un prototipo con una tarea habitual. Sus comentarios nos ayudan a decidir qué desarrollar primero."
+    },
+    "launch": {
+      "title": "Desarrollar e implantar",
+      "body": "Conectamos el software con tus herramientas, comprobamos los casos especiales con tu equipo y planificamos juntos la puesta en marcha."
+    },
+    "care": {
+      "title": "Acompañar a tu equipo",
+      "body": "Acordamos quién atiende las incidencias, cómo contactar y qué mejoras priorizar a medida que cambian tus necesidades."
     }
   }
 }

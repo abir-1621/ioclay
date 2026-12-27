@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import '@/styles/globals.css';
+import '@/styles/landing.css';
 
 /**
  * The <html> element lives in app/[locale]/layout.tsx so `lang` and `dir` are set per locale.

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteDescription": "A ioclay cria sistemas de IA, automação e produtos para startups para empresas do mundo todo. Engenharia sênior a partir de Bangladesh, no seu fuso horário.",
+    "siteDescription": "Desenvolvemos software sob medida, automatizamos tarefas repetitivas e damos suporte aos sistemas que sua equipe usa.",
     "titleSuffix": "ioclay",
     "ogTagline": "Com 1 e 0, damos forma a tudo."
   },
@@ -100,6 +100,58 @@
       "body": "Já fomos avisados. Tente novamente em instantes.",
       "retry": "Tentar novamente",
       "home": "Ir para o início"
+    }
+  },
+  "landing": {
+    "meta": "Software sob medida, automação e suporte de TI",
+    "title": "Software que se adapta ao seu jeito de trabalhar",
+    "end": ".",
+    "intro": "Desenvolvemos software sob medida, automatizamos tarefas repetitivas e damos suporte aos sistemas que sua equipe usa.",
+    "image": "Um número um de terracota ao lado de um zero de cerâmica azul-cobalto",
+    "explore": "Ver serviços",
+    "talk": "Vamos conversar",
+    "contact": "Fale conosco",
+    "approach": "Como trabalhamos",
+    "top": "Voltar ao topo",
+    "processTitle": "Da primeira conversa ao uso diário.",
+    "aboutTitle": "Por que ioclay?",
+    "name": "O “io” faz referência ao 1 e ao 0 do código binário. A argila, ou “clay” em inglês, pode assumir quase qualquer forma.",
+    "belief": "Somos uma empresa de software com sede em Daca, Bangladesh. Primeiro entendemos a rotina da sua empresa e depois adaptamos a tecnologia a ela.",
+    "question": "O que atrasa sua equipe?",
+    "prompt": "Conte qual tarefa, ferramenta ou processo você gostaria de melhorar.",
+    "copy": "Copiar e-mail",
+    "copied": "Endereço copiado",
+    "manual": "Selecione e copie o endereço",
+    "software": {
+      "title": "Software sob medida",
+      "body": "Quando planilhas e ferramentas prontas deixam de atender às suas necessidades, criamos aplicações web, aplicativos móveis e sistemas internos.",
+      "cta": "Conversar sobre software"
+    },
+    "automation": {
+      "title": "Automação e IA",
+      "body": "Conectamos suas ferramentas e automatizamos a troca de informações. As decisões importantes continuam nas mãos da sua equipe.",
+      "cta": "Conversar sobre automação"
+    },
+    "support": {
+      "title": "Suporte de TI",
+      "body": "Resolvemos problemas, cuidamos da manutenção das aplicações e ajudamos sua equipe a acompanhar mudanças nos sistemas.",
+      "cta": "Conversar sobre suporte"
+    },
+    "listen": {
+      "title": "Entender a necessidade",
+      "body": "Mostre onde o trabalho trava. Juntos identificamos as etapas, as pessoas envolvidas e a mudança que faria mais diferença."
+    },
+    "prototype": {
+      "title": "Testar a ideia",
+      "body": "Sua equipe experimenta um protótipo com uma tarefa do dia a dia. Os comentários ajudam a definir o que desenvolver primeiro."
+    },
+    "launch": {
+      "title": "Desenvolver e implantar",
+      "body": "Integramos o software às suas ferramentas, testamos as exceções com a equipe e planejamos a implantação em conjunto."
+    },
+    "care": {
+      "title": "Acompanhar a operação",
+      "body": "Combinamos quem resolve os problemas, como entrar em contato e quais melhorias priorizar conforme suas necessidades mudam."
     }
   }
 }

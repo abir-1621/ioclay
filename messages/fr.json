@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteDescription": "ioclay conçoit des systèmes d’IA, de l’automatisation et des produits pour startups, pour des entreprises du monde entier. Une ingénierie expérimentée depuis le Bangladesh, dans votre fuseau horaire.",
+    "siteDescription": "Nous créons des logiciels sur mesure, automatisons les tâches répétitives et assurons le suivi de vos systèmes.",
     "titleSuffix": "ioclay",
     "ogTagline": "Avec des 1 et des 0, nous façonnons tout."
   },
@@ -100,6 +100,58 @@
       "body": "Nous avons été prévenus. Veuillez réessayer dans un instant.",
       "retry": "Réessayer",
       "home": "Aller à l’accueil"
+    }
+  },
+  "landing": {
+    "meta": "Logiciels sur mesure, automatisation et assistance informatique",
+    "title": "Des logiciels adaptés à votre façon de travailler",
+    "end": ".",
+    "intro": "Nous créons des logiciels sur mesure, automatisons les tâches répétitives et assurons le suivi de vos systèmes.",
+    "image": "Un 1 en terre cuite et un 0 en céramique bleu cobalt",
+    "explore": "Nos services",
+    "talk": "Parlons-en",
+    "contact": "Nous contacter",
+    "approach": "Notre approche",
+    "top": "Haut de page",
+    "processTitle": "Du premier échange à l’utilisation quotidienne.",
+    "aboutTitle": "Pourquoi ioclay ?",
+    "name": "Le « io » de notre nom évoque le 1 et le 0 du code binaire. L’argile, ou « clay » en anglais, peut prendre presque toutes les formes.",
+    "belief": "Notre entreprise de logiciels est basée à Dacca, au Bangladesh. Nous apprenons à connaître vos méthodes avant de concevoir les outils adaptés.",
+    "question": "Qu’est-ce qui freine votre équipe ?",
+    "prompt": "Parlez-nous d’une tâche, d’un outil ou d’un processus que vous aimeriez améliorer.",
+    "copy": "Copier l’adresse",
+    "copied": "Adresse copiée",
+    "manual": "Sélectionnez et copiez l’adresse",
+    "software": {
+      "title": "Logiciels sur mesure",
+      "body": "Quand les tableurs et les outils standard ne suffisent plus, nous développons des applications web et mobiles et des outils internes adaptés à votre équipe.",
+      "cta": "Parler de vos logiciels"
+    },
+    "automation": {
+      "title": "Automatisation et IA",
+      "body": "Nous relions vos outils et automatisons les échanges courants. Votre équipe garde la main sur les décisions importantes.",
+      "cta": "Parler d’automatisation"
+    },
+    "support": {
+      "title": "Assistance informatique",
+      "body": "Nous résolvons les incidents, entretenons vos applications et accompagnons votre équipe à mesure que vos systèmes évoluent.",
+      "cta": "Parler d’assistance"
+    },
+    "listen": {
+      "title": "Comprendre le besoin",
+      "body": "Montrez-nous où le travail ralentit. Ensemble, nous identifions les étapes, les personnes concernées et la priorité à traiter."
+    },
+    "prototype": {
+      "title": "Tester l’idée",
+      "body": "Votre équipe teste un prototype sur une tâche familière. Ses retours déterminent ce que nous développons en premier."
+    },
+    "launch": {
+      "title": "Déployer la solution",
+      "body": "Nous intégrons vos outils existants, vérifions les cas particuliers avec votre équipe et préparons le déploiement ensemble."
+    },
+    "care": {
+      "title": "Assurer le suivi",
+      "body": "Nous définissons ensemble les responsabilités, les contacts en cas de problème et les améliorations à prévoir."
     }
   }
 }

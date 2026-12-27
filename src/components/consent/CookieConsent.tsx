@@ -1,7 +1,6 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import { Link } from '@/i18n/navigation';
 import { Button } from '@/components/ui/Button';
 
 const KEY = 'ioclay-consent';
@@ -35,7 +34,7 @@ function readChoice(): Choice | null {
 export function CookieConsent({
   labels,
 }: {
-  labels: { title: string; body: string; accept: string; reject: string; policy: string };
+  labels: { title: string; body: string; accept: string; reject: string };
 }) {
   const [open, setOpen] = useState(false);
 
@@ -66,15 +65,12 @@ export function CookieConsent({
     <section
       role="region"
       aria-labelledby="consent-title"
-      className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-xl rounded-[var(--radius-lg)] border border-line bg-surface p-5 shadow-2xl shadow-black/40 sm:inset-x-auto sm:end-4 sm:bottom-4"
+      className="border-line bg-surface fixed inset-x-3 bottom-3 z-50 mx-auto max-w-xl rounded-[var(--radius-lg)] border p-5 shadow-2xl shadow-black/40 sm:inset-x-auto sm:end-4 sm:bottom-4"
     >
       <h2 id="consent-title" className="text-base">
         {labels.title}
       </h2>
-      <p className="mt-2 text-sm text-muted">
-        {labels.body}{' '}
-        <Link href="/legal/cookies">{labels.policy}</Link>
-      </p>
+      <p className="text-muted mt-2 text-sm">{labels.body}</p>
       <div className="mt-4 flex flex-wrap gap-2">
         <Button size="md" onClick={() => decide('granted')}>
           {labels.accept}
@@ -92,7 +88,7 @@ export function CookieSettingsButton({ label }: { label: string }) {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event('ioclay:consent-open'))}
-      className="text-sm text-muted underline-offset-4 hover:text-fg hover:underline"
+      className="text-muted hover:text-fg text-sm underline-offset-4 hover:underline"
     >
       {label}
     </button>

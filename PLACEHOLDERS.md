@@ -1,5 +1,7 @@
 # Placeholders and claims to confirm
 
+> These planning notes describe the original website, preserved on `design-v1`. See [README.md](README.md) for the current homepage, contact details and release checks.
+
 Nothing here may be invented. Fill each item with real, approved information before launch.
 On the site, missing items render as `[PLACEHOLDER: …]` or are left out of structured data.
 

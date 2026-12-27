@@ -6,9 +6,7 @@ import localFont from 'next/font/local';
  * Script fonts for bn/ar/ja/zh are loaded per locale from public/fonts/<locale>.css.
  */
 export const inter = localFont({
-  src: [
-    { path: '../fonts/inter-latin-wght.woff2', weight: '100 900', style: 'normal' },
-  ],
+  src: [{ path: '../fonts/inter-latin-wght.woff2', weight: '100 900', style: 'normal' }],
   variable: '--font-inter',
   display: 'swap',
   fallback: ['ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'Arial'],

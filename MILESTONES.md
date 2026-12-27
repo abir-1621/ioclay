@@ -1,5 +1,7 @@
 # ioclay website: milestones
 
+> These planning notes describe the original website, preserved on `design-v1`. See [README.md](README.md) for the current homepage, contact details and release checks.
+
 Hosting: Vercel. Every milestone ends with a review on a preview URL and approval before the next starts.
 
 | # | Milestone | Status |

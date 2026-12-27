@@ -60,7 +60,7 @@ export function LanguageSwitcher({
         aria-expanded={open}
         aria-controls={listId}
         onClick={() => setOpen((v) => !v)}
-        className="flex min-h-11 items-center gap-2 rounded-full px-3 text-sm text-muted transition-colors hover:bg-surface-2 hover:text-fg"
+        className="text-muted hover:bg-surface-2 hover:text-fg flex min-h-11 items-center gap-2 rounded-full px-3 text-sm transition-colors"
       >
         <Icon name="globe" size={18} />
         <span className="sr-only">{`${label}: `}</span>
@@ -70,7 +70,7 @@ export function LanguageSwitcher({
       <ul
         id={listId}
         hidden={!open}
-        className={`absolute z-50 min-w-48 rounded-[var(--radius-md)] border border-line bg-surface p-1.5 shadow-2xl shadow-black/30 ${align === 'end' ? 'end-0' : 'start-0'} ${placement === 'up' ? 'bottom-full mb-2' : 'top-full mt-2'}`}
+        className={`border-line bg-surface absolute z-50 max-h-[min(60svh,30rem)] min-w-48 overflow-y-auto rounded-[var(--radius-md)] border p-1.5 shadow-2xl shadow-black/30 ${align === 'end' ? 'end-0' : 'start-0'} ${placement === 'up' ? 'bottom-full mb-2' : 'top-full mt-2'}`}
       >
         {locales.map((l) => {
           const meta = localeMeta[l];
@@ -85,7 +85,7 @@ export function LanguageSwitcher({
                 dir={meta.dir}
                 aria-current={current ? 'true' : undefined}
                 onClick={() => setOpen(false)}
-                className="flex min-h-11 items-center justify-between gap-4 rounded-[var(--radius-sm)] px-3 text-sm text-fg no-underline hover:bg-surface-2 hover:text-fg aria-[current]:text-accent-text"
+                className="text-fg hover:bg-surface-2 hover:text-fg aria-[current]:text-accent-text flex min-h-11 items-center justify-between gap-4 rounded-[var(--radius-sm)] px-3 text-sm no-underline"
               >
                 <span>{meta.nativeName}</span>
                 {current && <Icon name="check" size={16} />}

@@ -7,10 +7,10 @@ import '@/styles/globals.css';
  */
 export default function GlobalNotFound() {
   return (
-    <html lang="en" data-theme="dark">
-      <body className="grid min-h-dvh place-items-center bg-bg p-8 text-fg">
+    <html lang="en" data-theme="light">
+      <body className="bg-bg text-fg grid min-h-dvh place-items-center p-8">
         <main className="max-w-md text-center">
-          <p className="font-mono text-sm text-muted">{'404'}</p>
+          <p className="text-muted font-mono text-sm">{'404'}</p>
           <h1 className="mt-4 text-3xl">{'Page not found'}</h1>
           <p className="mt-6">
             <Link href="/">{'ioclay home'}</Link>

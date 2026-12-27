@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteDescription": "ioclay builds AI systems, automation and startup products for companies worldwide. Senior engineering from Bangladesh, working in your time zone.",
+    "siteDescription": "We build custom software, automate repetitive tasks and support the systems your team relies on.",
     "titleSuffix": "ioclay",
     "ogTagline": "From 1 and 0, we shape anything."
   },
@@ -914,5 +914,57 @@
   },
   "testimonial": {
     "quoteLabel": "Testimonial"
+  },
+  "landing": {
+    "meta": "Custom software, automation and IT support",
+    "title": "Software shaped\naround how\nyou work",
+    "end": ".",
+    "intro": "We build custom software, automate repetitive tasks and support the systems your team relies on.",
+    "image": "A terracotta one leaning against a cobalt ceramic zero",
+    "explore": "Explore services",
+    "talk": "Talk to us",
+    "contact": "Get in touch",
+    "approach": "How we work",
+    "top": "Back to top",
+    "processTitle": "From the first call to daily use.",
+    "aboutTitle": "Why ioclay?",
+    "name": "The “io” in our name is a nod to 1 and 0, the building blocks of software. Clay can take almost any shape.",
+    "belief": "We’re a software company based in Dhaka, Bangladesh. We start by learning how your business works, then shape the technology around it.",
+    "question": "What’s slowing your team down?",
+    "prompt": "Tell us about a task, a tool or a process you’d like to improve.",
+    "copy": "Copy email",
+    "copied": "Address copied",
+    "manual": "Select and copy the address",
+    "software": {
+      "title": "Custom software",
+      "body": "When spreadsheets and off-the-shelf tools stop fitting, we build web apps, mobile apps and internal tools around your team.",
+      "cta": "Discuss software"
+    },
+    "automation": {
+      "title": "Automation & AI",
+      "body": "We connect the tools you already use, automate routine handoffs and put people in control of the decisions that matter.",
+      "cta": "Discuss automation"
+    },
+    "support": {
+      "title": "IT support",
+      "body": "We troubleshoot issues, maintain your applications and help your team adapt as your systems change.",
+      "cta": "Discuss support"
+    },
+    "listen": {
+      "title": "Understand the problem",
+      "body": "Show us where work slows down. Together we map the steps, the people involved and the change that would matter most."
+    },
+    "prototype": {
+      "title": "Test the idea",
+      "body": "Your team tries a working prototype with a familiar task. Their feedback shapes what we build first and what can wait."
+    },
+    "launch": {
+      "title": "Build and roll out",
+      "body": "We connect the software to your existing tools, check unusual cases with your team and plan the rollout together."
+    },
+    "care": {
+      "title": "Stay involved",
+      "body": "We agree on who handles issues, how to reach them and which improvements to tackle as your needs change."
+    }
   }
 }

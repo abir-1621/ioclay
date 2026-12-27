@@ -2,14 +2,14 @@ import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { localeMeta, type Locale } from '@/i18n/locales';
 import { inter, spaceGrotesk } from '@/lib/fonts';
 import { site } from '@/config/site';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
-import { themeInitScript } from '@/components/layout/ThemeToggle';
+import { themeInitScript } from '@/lib/theme';
 import { CookieConsent } from '@/components/consent/CookieConsent';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { localBusiness, organization, website } from '@/lib/jsonld';
@@ -20,24 +20,25 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'meta' });
+  const t = await getTranslations({ locale, namespace: 'landing' });
   return {
     metadataBase: new URL(site.url),
     title: { template: `%s | ${site.name}`, default: site.name },
-    description: t('siteDescription'),
+    description: t('intro'),
     applicationName: site.name,
     formatDetection: { telephone: false, email: false, address: false },
   };
 }
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: '(prefers-color-scheme: dark)', color: '#0b0b0a' },
-    { media: '(prefers-color-scheme: light)', color: '#f6f5f3' },
-  ],
-  colorScheme: 'dark light',
+  themeColor: '#f7f5ef',
+  colorScheme: 'light dark',
 };
 
 export default async function LocaleLayout({
@@ -53,15 +54,12 @@ export default async function LocaleLayout({
 
   const meta = localeMeta[locale as Locale];
   const t = await getTranslations({ locale });
-  const messages = await getMessages();
-  // Ship only the namespaces client components need.
-  const clientMessages = { common: messages.common, contact: messages.contact };
 
   return (
     <html
       lang={meta.hreflang}
       dir={meta.dir}
-      data-theme="dark"
+      data-theme="light"
       className={`${inter.variable} ${spaceGrotesk.variable}`}
       suppressHydrationWarning
     >
@@ -69,32 +67,33 @@ export default async function LocaleLayout({
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         {meta.scriptFont && <link rel="stylesheet" href={meta.scriptFont} precedence="default" />}
       </head>
-      <body>
+      <body id="top">
         <a
           href="#main"
-          className="sr-only-focusable fixed start-4 top-3 z-[60] rounded-full bg-accent px-4 py-2 text-sm font-semibold text-accent-ink no-underline"
+          className="sr-only-focusable bg-accent text-accent-ink fixed start-4 top-3 z-[60] rounded-full px-4 py-2 text-sm font-semibold no-underline"
         >
           {t('common.skipToContent')}
         </a>
-        <NextIntlClientProvider locale={locale} messages={clientMessages}>
+        <NextIntlClientProvider locale={locale} messages={null}>
           <Header locale={locale} />
           <main id="main" tabIndex={-1} className="outline-none">
             {children}
           </main>
           <Footer locale={locale} />
-          <CookieConsent
-            labels={{
-              title: t('consent.title'),
-              body: t('consent.body'),
-              accept: t('consent.accept'),
-              reject: t('consent.reject'),
-              policy: t('consent.policy'),
-            }}
-          />
+          {process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN && (
+            <CookieConsent
+              labels={{
+                title: t('consent.title'),
+                body: t('consent.body'),
+                accept: t('consent.accept'),
+                reject: t('consent.reject'),
+              }}
+            />
+          )}
         </NextIntlClientProvider>
         <JsonLd
           data={[
-            organization(t('meta.siteDescription')),
+            organization(t('landing.intro')),
             website(locale),
             ...site.offices.map((o) => localBusiness(o, t(`offices.${o.id}`))),
           ]}
