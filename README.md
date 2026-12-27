@@ -2,6 +2,8 @@
 
 A light-first Next.js website for custom software, automation and ongoing IT support. The original design is preserved on the `design-v1` branch. The current site is on `main`.
 
+Read the [website design guidelines](DESIGN.md) before changing the layout, copy or artwork. The guide includes the current colour and type settings, a section template and a review checklist.
+
 ## Getting started
 
 Use Node.js 22 or 24 and run `npm ci`, then `npm run dev`. The English homepage is at [localhost:3000/en](http://localhost:3000/en).
