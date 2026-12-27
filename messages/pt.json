@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "siteDescription": "A ioclay cria sistemas de IA, automação e produtos para startups para empresas do mundo todo. Engenharia sênior a partir de Bangladesh, no seu fuso horário.",
+    "titleSuffix": "ioclay",
+    "ogTagline": "Com 1 e 0, damos forma a tudo."
+  },
+  "common": {
+    "skipToContent": "Pular para o conteúdo",
+    "menu": "Menu",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "close": "Fechar",
+    "language": "Idioma",
+    "chooseLanguage": "Escolher idioma",
+    "theme": "Tema",
+    "switchToLight": "Mudar para o tema claro",
+    "switchToDark": "Mudar para o tema escuro",
+    "home": "Início",
+    "breadcrumb": "Trilha de navegação",
+    "learnMore": "Saiba mais",
+    "learnMoreAbout": "Saiba mais sobre {name}",
+    "readMore": "Continuar lendo",
+    "viewAll": "Ver tudo",
+    "startProject": "Iniciar um projeto",
+    "forStartups": "Para startups",
+    "bookCall": "Agendar uma conversa",
+    "contactUs": "Fale conosco",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "comingSoon": "Em breve",
+    "loading": "Carregando",
+    "required": "obrigatório",
+    "optional": "opcional",
+    "pauseMotion": "Pausar animação",
+    "playMotion": "Reproduzir animação",
+    "opensInNewTab": "abre em uma nova aba"
+  },
+  "nav": {
+    "primary": "Navegação principal",
+    "services": "Serviços",
+    "servicesOverview": "Todos os serviços",
+    "ai": "IA para empresas",
+    "aiShort": "Estratégia, agentes, sistemas de conhecimento e produtos de IA.",
+    "automation": "Automação",
+    "automationShort": "Processos, integrações, pipelines de dados e ferramentas internas.",
+    "startups": "Startups",
+    "startupsShort": "Parceiro de desenvolvimento, preparação para investidores e ioclay Ventures.",
+    "industries": "Setores",
+    "work": "Projetos",
+    "insights": "Artigos",
+    "about": "Sobre",
+    "careers": "Carreiras",
+    "contact": "Contato",
+    "search": "Buscar"
+  },
+  "footer": {
+    "tagline": "Com 1 e 0, damos forma a tudo.",
+    "summary": "IA, automação e engenharia para startups, para empresas do mundo todo. Sede em Bangladesh.",
+    "company": "Empresa",
+    "services": "Serviços",
+    "startups": "Startups",
+    "legal": "Jurídico",
+    "offices": "Escritórios",
+    "follow": "Siga-nos",
+    "newsletter": {
+      "title": "Notas de campo",
+      "description": "Um e-mail curto quando publicarmos algo útil sobre IA e automação. No máximo uma vez por mês.",
+      "emailLabel": "E-mail corporativo",
+      "submit": "Assinar",
+      "success": "Obrigado, sua inscrição foi feita.",
+      "error": "Não funcionou. Tente novamente em instantes.",
+      "invalid": "Informe um endereço de e-mail válido.",
+      "privacy": "Usamos seu e-mail apenas para enviar a newsletter. Cancele quando quiser."
+    },
+    "rights": "© {year} ioclay. Todos os direitos reservados.",
+    "cookieSettings": "Configurações de cookies"
+  },
+  "offices": { "dhaka": "Daca, Bangladesh", "dhakaCity": "Daca", "hq": "Sede" },
+  "contact": {
+    "form": { "honeypot": "Deixe este campo em branco" },
+    "offices": { "localTime": "Horário local em {city}" }
+  },
+  "consent": {
+    "title": "Cookies e estatísticas",
+    "body": "Usamos armazenamento essencial para lembrar seu idioma e tema. Com sua permissão, também usamos estatísticas que respeitam a privacidade, sem cookies. Você pode mudar isso a qualquer momento.",
+    "accept": "Permitir estatísticas",
+    "reject": "Somente essenciais",
+    "policy": "Política de cookies"
+  },
+  "errors": {
+    "notFound": {
+      "meta": "Página não encontrada",
+      "title": "Esta página não existe ou foi movida.",
+      "body": "Confira o endereço ou recomece por uma destas páginas.",
+      "home": "Ir para o início",
+      "contact": "Fale conosco"
+    },
+    "server": {
+      "title": "Algo deu errado do nosso lado.",
+      "body": "Já fomos avisados. Tente novamente em instantes.",
+      "retry": "Tentar novamente",
+      "home": "Ir para o início"
+    }
+  }
+}

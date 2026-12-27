@@ -1,0 +1,8 @@
+.next
+node_modules
+public/fonts
+prototypes
+playwright-report
+test-results
+*.md
+messages

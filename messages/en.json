@@ -1,0 +1,918 @@
+{
+  "meta": {
+    "siteDescription": "ioclay builds AI systems, automation and startup products for companies worldwide. Senior engineering from Bangladesh, working in your time zone.",
+    "titleSuffix": "ioclay",
+    "ogTagline": "From 1 and 0, we shape anything."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "language": "Language",
+    "chooseLanguage": "Choose language",
+    "theme": "Theme",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "learnMore": "Learn more",
+    "learnMoreAbout": "Learn more about {name}",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "startProject": "Start a project",
+    "forStartups": "For startups",
+    "bookCall": "Book a call",
+    "contactUs": "Contact us",
+    "next": "Next",
+    "previous": "Previous",
+    "comingSoon": "Coming soon",
+    "loading": "Loading",
+    "required": "required",
+    "optional": "optional",
+    "pauseMotion": "Pause animation",
+    "playMotion": "Play animation",
+    "opensInNewTab": "opens in a new tab",
+    "relatedServices": "Related services",
+    "relatedIndustries": "Industries",
+    "relatedInsights": "Related insights",
+    "relatedWork": "Related work",
+    "faq": "Frequently asked questions",
+    "techStack": "Tools we work with",
+    "techStackNote": "We choose tools for your constraints, not ours. These are the ones we use most."
+  },
+  "nav": {
+    "primary": "Main",
+    "services": "Services",
+    "servicesOverview": "All services",
+    "ai": "AI for Business",
+    "aiShort": "Strategy, agents, knowledge systems and AI products.",
+    "automation": "Automation",
+    "automationShort": "Processes, integrations, data pipelines and internal tools.",
+    "startups": "Startups",
+    "startupsShort": "Build partner, investor readiness and ioclay Ventures.",
+    "industries": "Industries",
+    "work": "Work",
+    "insights": "Insights",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Contact",
+    "search": "Search"
+  },
+  "footer": {
+    "tagline": "From 1 and 0, we shape anything.",
+    "summary": "AI, automation and startup engineering for companies worldwide. Headquartered in Bangladesh.",
+    "company": "Company",
+    "services": "Services",
+    "startups": "Startups",
+    "legal": "Legal",
+    "offices": "Offices",
+    "follow": "Follow",
+    "newsletter": {
+      "title": "Field notes",
+      "description": "A short email when we publish something useful about AI and automation. No more than once a month.",
+      "emailLabel": "Work email",
+      "submit": "Subscribe",
+      "success": "Thanks, you’re subscribed.",
+      "error": "That didn’t work. Please try again in a moment.",
+      "invalid": "Please enter a valid email address.",
+      "privacy": "We use your email only to send the newsletter. Unsubscribe any time."
+    },
+    "rights": "© {year} ioclay. All rights reserved.",
+    "cookieSettings": "Cookie settings"
+  },
+  "offices": {
+    "dhaka": "Dhaka, Bangladesh",
+    "dhakaCity": "Dhaka",
+    "hq": "Headquarters"
+  },
+  "placeholder": {
+    "notice": "Placeholder"
+  },
+  "home": {
+    "meta": {
+      "title": "AI, automation and startup engineering",
+      "description": "ioclay designs and builds AI agents, automated workflows and products for funded startups. Engineering-led, based in Bangladesh, working worldwide."
+    },
+    "hero": {
+      "eyebrow": "AI · Automation · Startup engineering",
+      "title": "AI and automation that ship, and keep working.",
+      "lede": "From 1 and 0, we shape what your business needs: AI agents, automated workflows and products for funded startups. Engineered in Bangladesh, delivered worldwide.",
+      "decode": "{bits} reads “{word}”"
+    },
+    "trust": {
+      "title": "Clients and partners",
+      "certifications": "Certifications and partners"
+    },
+    "pillars": {
+      "eyebrow": "What we do",
+      "title": "Three ways we work with you",
+      "lede": "Most clients start with one and add the others as the first results land.",
+      "ai": {
+        "title": "AI for Business",
+        "outcome": "Put AI to work on real tasks: agents that act on your systems, assistants that answer from your own documents, and products with AI at their core.",
+        "cta": "Explore AI services"
+      },
+      "automation": {
+        "title": "Automation",
+        "outcome": "Remove the copy-paste work between your systems. Fewer manual steps, fewer errors, and data that arrives where it’s needed on time.",
+        "cta": "Explore automation"
+      },
+      "startups": {
+        "title": "Startup Partnership",
+        "outcome": "A senior build team for funded startups. We take you from MVP to scale, get you ready for investor diligence, and selectively invest.",
+        "cta": "Explore startup partnership"
+      }
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "A clear path from first call to running system",
+      "lede": "Fixed scope for each phase, a working result at the end of it, and no surprises on the invoice."
+    },
+    "work": {
+      "eyebrow": "Selected work",
+      "title": "Problems, approaches, results",
+      "lede": "Every engagement is measured against a number we agree on at the start.",
+      "cta": "See all work"
+    },
+    "numbers": {
+      "eyebrow": "In numbers",
+      "title": "ioclay at a glance",
+      "projects": "Projects delivered",
+      "countries": "Countries served",
+      "team": "Engineers and specialists",
+      "engagement": "Average engagement",
+      "months": "{count, plural, one {# month} other {# months}}"
+    },
+    "why": {
+      "eyebrow": "Why ioclay",
+      "title": "What you can expect from us",
+      "engineering": {
+        "title": "Engineering quality you can audit",
+        "body": "Code reviews on every change, automated tests, documented architecture and handover you can actually use. You own everything we write."
+      },
+      "timezones": {
+        "title": "Working hours that overlap with yours",
+        "body": "From Dhaka (GMT+6) we share working hours with Europe, the Gulf and East Asia, and hand work over to North America at the end of its day."
+      },
+      "pricing": {
+        "title": "Pricing you can plan around",
+        "body": "Fixed-price discovery, then a fixed scope per phase or a dedicated team at a monthly rate. You always know what the next invoice will say."
+      },
+      "security": {
+        "title": "Security from the first commit",
+        "body": "Least-privilege access, secrets out of code, encrypted data at rest and in transit, and NDAs as standard. We work inside your cloud when you need it."
+      }
+    },
+    "startupBand": {
+      "eyebrow": "For founders",
+      "title": "Building a startup? Get a senior team without hiring one.",
+      "body": "MVPs in weeks, scaling when it matters, investor-ready technology, and for a few companies each year, investment from ioclay Ventures.",
+      "cta": "Explore the startup hub"
+    },
+    "testimonials": {
+      "eyebrow": "Client voices",
+      "title": "What clients say"
+    },
+    "insights": {
+      "eyebrow": "Insights",
+      "title": "Latest thinking",
+      "cta": "All insights",
+      "empty": "Our first articles are in the works. Subscribe to field notes in the footer to get them when they’re out."
+    },
+    "finalCta": {
+      "title": "Have a problem worth solving?",
+      "body": "Tell us what slows your team down. In one call we’ll tell you honestly whether AI or automation can fix it, and what it would take.",
+      "primary": "Book a call",
+      "secondary": "Write to us"
+    }
+  },
+  "process": {
+    "discover": {
+      "title": "Discover",
+      "body": "We map the process, the data and the people involved, and agree on the number that defines success.",
+      "duration": "1–2 weeks"
+    },
+    "design": {
+      "title": "Design",
+      "body": "Architecture, prototypes and a delivery plan with fixed scope. You see it working on real data before we build.",
+      "duration": "1–3 weeks"
+    },
+    "build": {
+      "title": "Build",
+      "body": "Short iterations with a demo every two weeks. Tested, documented and deployed into your environment.",
+      "duration": "4–12 weeks"
+    },
+    "scale": {
+      "title": "Scale",
+      "body": "We monitor, improve and extend what works, or hand it over to your team with training and documentation.",
+      "duration": "Ongoing"
+    },
+    "step": "Step {number}"
+  },
+  "services": {
+    "meta": {
+      "title": "Services",
+      "description": "AI strategy, AI agents, knowledge systems, AI products, process automation, systems integration, data pipelines and internal tools."
+    },
+    "index": {
+      "eyebrow": "Services",
+      "title": "AI and automation, engineered to last",
+      "lede": "Two practices, one team. We pick the simplest thing that solves the problem, then build it properly."
+    },
+    "labels": {
+      "problem": "The problem",
+      "deliver": "What we deliver",
+      "useCases": "Where it works",
+      "process": "How the engagement runs",
+      "servicesInPillar": "Services in {pillar}",
+      "relatedCase": "Related case study",
+      "ctaTitle": "Talk to an engineer about {service}",
+      "ctaBody": "A 30-minute call with someone who builds this for a living. No sales script."
+    },
+    "pillars": {
+      "ai": {
+        "meta": {
+          "title": "AI for Business",
+          "description": "AI strategy, custom AI agents, LLM integration, RAG knowledge systems and AI product development for SMEs, mid-market companies and startups."
+        },
+        "eyebrow": "AI for Business",
+        "title": "AI that does real work inside your business",
+        "lede": "We help you decide where AI pays off, then build agents, assistants and products that run on your data and your systems, with the controls your risk team expects.",
+        "problemTitle": "Pilots are easy. Production is hard.",
+        "problemBody": "Most AI projects stall between a promising demo and a system people rely on. The gaps are rarely the model. They are data access, evaluation, cost control, security and change management. We plan for those from day one."
+      },
+      "automation": {
+        "meta": {
+          "title": "Automation",
+          "description": "Workflow and process automation, systems integration, RPA, data pipelines and internal tools that remove manual work and connect your systems."
+        },
+        "eyebrow": "Automation",
+        "title": "Less manual work, fewer errors, faster cycles",
+        "lede": "We connect the systems you already have, automate the steps between them, and build the small internal tools that make your team faster.",
+        "problemTitle": "Your people are doing the work your systems should do.",
+        "problemBody": "Re-keying orders, reconciling spreadsheets, chasing approvals by email. Every manual step adds delay and risk. Good automation is boring, reliable and visible: when it fails, someone knows within minutes."
+      }
+    },
+    "items": {
+      "aiStrategy": {
+        "meta": {
+          "title": "AI strategy and roadmap",
+          "description": "Find the AI use cases that pay off in your business, size them, and get a roadmap your board and your engineers both trust."
+        },
+        "name": "AI Strategy",
+        "summary": "Find the use cases that pay off, and a roadmap to deliver them.",
+        "title": "Know where AI pays off before you spend on it",
+        "lede": "A short, structured engagement that turns AI ambitions into a ranked list of use cases with costs, risks and a delivery plan.",
+        "problem": "Leadership wants an AI plan. Vendors pitch tools. Teams run disconnected pilots. Without a shared view of value, data readiness and risk, budget goes to the loudest idea instead of the best one.",
+        "deliverables": {
+          "1": { "title": "Use-case map", "body": "Every candidate use case scored on value, feasibility, data readiness and risk." },
+          "2": { "title": "Business cases", "body": "Cost, expected benefit and payback for the top three, with the assumptions written down." },
+          "3": { "title": "Architecture and vendor options", "body": "Build, buy or blend, with model and platform choices matched to your security and data residency needs." },
+          "4": { "title": "90-day roadmap", "body": "A sequenced plan with owners, milestones and the first pilot ready to start." }
+        },
+        "useCases": {
+          "1": { "title": "Board-ready AI plan", "body": "A defensible answer to “what is our AI strategy?” with numbers behind it." },
+          "2": { "title": "Pilot rescue", "body": "Review stalled pilots and decide which to scale, fix or stop." },
+          "3": { "title": "AI governance", "body": "Usage policies, model risk controls and an approval path that doesn’t block progress." }
+        },
+        "faq": {
+          "1": { "q": "How long does an AI strategy engagement take?", "a": "Typically three to six weeks, depending on the number of departments and the state of your data. We agree the scope and price before we start." },
+          "2": { "q": "Do we need clean data before we start?", "a": "No. Assessing data readiness is part of the work. We tell you what is usable now, what needs fixing, and what that costs." },
+          "3": { "q": "Will you push a particular AI vendor?", "a": "No. We have no reseller agreements. We recommend models and platforms based on your requirements for cost, quality, security and data residency." }
+        }
+      },
+      "aiAgents": {
+        "meta": {
+          "title": "Custom AI agents and LLM integration",
+          "description": "AI agents that take actions in your systems, and LLM features integrated into your products, with evaluation, guardrails and cost control."
+        },
+        "name": "AI Agents & LLM Integration",
+        "summary": "Agents that take actions in your systems, with guardrails.",
+        "title": "AI agents that get work done, safely",
+        "lede": "We design and build AI agents that read, decide and act across your tools: triaging requests, drafting responses, updating records and escalating to people when they should.",
+        "problem": "Chat interfaces answer questions. The value is in finishing tasks. That needs reliable tool use, access control, evaluation against real cases and a clear handover to humans. Without those, agents stay demos.",
+        "deliverables": {
+          "1": { "title": "Agent design", "body": "Task boundaries, tools, permissions and escalation rules, agreed with the people who own the process." },
+          "2": { "title": "Integrations", "body": "Secure connections to your CRM, ERP, ticketing, email and internal APIs." },
+          "3": { "title": "Evaluation suite", "body": "Test sets built from your real cases, run on every change, so quality is measured, not assumed." },
+          "4": { "title": "Guardrails and monitoring", "body": "Input and output checks, audit logs, cost limits and dashboards for accuracy, latency and spend." }
+        },
+        "useCases": {
+          "1": { "title": "Customer support triage", "body": "Classify, answer routine requests and route the rest with a summary attached." },
+          "2": { "title": "Back-office agents", "body": "Read invoices, purchase orders or claims, check them against rules and update the system of record." },
+          "3": { "title": "LLM features in your product", "body": "Search, summarisation, drafting and extraction built into the software your customers already use." }
+        },
+        "faq": {
+          "1": { "q": "Which models do you use?", "a": "We work with commercial models from OpenAI, Anthropic and Google, and with open-weight models you can host yourself. The choice depends on task quality, cost, latency and where your data may go." },
+          "2": { "q": "How do you stop an agent from making mistakes?", "a": "We limit what it can do, test it against real cases before launch, require human approval for high-impact actions, and monitor every run in production." },
+          "3": { "q": "Can the agent run inside our own cloud?", "a": "Yes. We deploy into your AWS, Azure or Google Cloud account, or on your own infrastructure, when your security policy requires it." }
+        }
+      },
+      "rag": {
+        "meta": {
+          "title": "Knowledge systems and RAG",
+          "description": "Retrieval-augmented generation (RAG) systems that answer from your documents and data, with sources, permissions and measurable accuracy."
+        },
+        "name": "Knowledge Systems / RAG",
+        "summary": "Answers from your own documents, with sources and permissions.",
+        "title": "Your company’s knowledge, one question away",
+        "lede": "We build knowledge systems that answer questions from your policies, contracts, manuals and tickets, cite their sources and respect who is allowed to see what.",
+        "problem": "Knowledge is spread across drives, wikis and inboxes. People ask colleagues or guess. Generic chatbots hallucinate and ignore permissions. A good knowledge system is mostly careful engineering around retrieval, access control and evaluation.",
+        "deliverables": {
+          "1": { "title": "Ingestion pipeline", "body": "Connectors, parsing and chunking for PDFs, Office files, wikis and databases, kept in sync automatically." },
+          "2": { "title": "Retrieval tuned to your content", "body": "Hybrid search, re-ranking and metadata filters, measured against questions your people actually ask." },
+          "3": { "title": "Permission-aware answers", "body": "Answers only use documents the person is allowed to see, with citations to the source." },
+          "4": { "title": "Quality dashboard", "body": "Accuracy, unanswered questions and feedback, so content owners know what to fix." }
+        },
+        "useCases": {
+          "1": { "title": "Internal help desk", "body": "HR, IT and policy questions answered instantly, with a link to the source." },
+          "2": { "title": "Field and service teams", "body": "Manuals and procedures searchable on a phone, in the language of the technician." },
+          "3": { "title": "Compliance and contracts", "body": "Find clauses, obligations and exceptions across thousands of documents." }
+        },
+        "faq": {
+          "1": { "q": "What is RAG?", "a": "Retrieval-augmented generation. The system first finds the relevant passages in your content, then a language model writes an answer based only on those passages and cites them." },
+          "2": { "q": "Does our data train the AI model?", "a": "No. We use providers and settings that do not train on your data, or open-weight models hosted in your environment." },
+          "3": { "q": "Which languages are supported?", "a": "Retrieval and answers work across major languages, including English, Arabic, German, French, Spanish, Portuguese, Japanese, Chinese and Bangla. We test with your content in each language you need." }
+        }
+      },
+      "aiProduct": {
+        "meta": {
+          "title": "AI product development",
+          "description": "Design and engineering of AI-powered products, from prototype to production, for startups and companies launching new digital products."
+        },
+        "name": "AI Product Development",
+        "summary": "New products with AI at the core, from prototype to production.",
+        "title": "From AI prototype to product people pay for",
+        "lede": "We design, build and launch products where AI is the core of the value, not a feature bolted on. Product thinking, UX and engineering in one team.",
+        "problem": "AI prototypes are quick to build and hard to turn into products. Quality varies, costs scale with usage, and users need to trust the output. Those are product decisions as much as technical ones.",
+        "deliverables": {
+          "1": { "title": "Product discovery", "body": "Who it’s for, the job it does, and the smallest version worth launching." },
+          "2": { "title": "UX for AI", "body": "Interfaces that show confidence, sources and next steps, and let users correct the system." },
+          "3": { "title": "Production engineering", "body": "Web and mobile apps, APIs, evaluation, observability and cost controls built in." },
+          "4": { "title": "Launch and iteration", "body": "Analytics, feedback loops and a release rhythm that improves the product every week." }
+        },
+        "useCases": {
+          "1": { "title": "Vertical AI products", "body": "Tools built for one industry’s workflow, such as underwriting, logistics planning or clinical documentation." },
+          "2": { "title": "AI features for existing products", "body": "New capabilities that give an established product a reason to upgrade." },
+          "3": { "title": "Internal products at scale", "body": "AI tools used by hundreds of employees, built with the same care as a customer product." }
+        },
+        "faq": {
+          "1": { "q": "Can you work with our in-house team?", "a": "Yes. We often form a joint team: your product owner and engineers with our specialists, using your repositories and processes." },
+          "2": { "q": "How do you control AI running costs?", "a": "We pick the smallest model that meets quality targets, cache where safe, and track cost per user action from the first release." },
+          "3": { "q": "Who owns the code and IP?", "a": "You do. All code, models fine-tuned for you and documentation are transferred to you under the contract." }
+        }
+      },
+      "processAutomation": {
+        "meta": {
+          "title": "Process automation consulting and RPA",
+          "description": "Workflow automation and RPA for finance, operations and customer processes. Fewer manual steps, fewer errors and full visibility."
+        },
+        "name": "Process Automation",
+        "summary": "Workflows that run themselves, and tell you when they can’t.",
+        "title": "Automate the work between people and systems",
+        "lede": "We find the manual steps that cost you the most, automate them with workflow tools, scripts or RPA, and make every run visible.",
+        "problem": "Approvals stuck in inboxes, data re-typed between systems, month-end done in spreadsheets. Each step is small. Together they cost days every month and create errors nobody sees until a customer does.",
+        "deliverables": {
+          "1": { "title": "Process discovery", "body": "We map the current process with the people who run it and measure where the time goes." },
+          "2": { "title": "Automated workflows", "body": "Built with the right tool for the job: workflow engines, APIs, scripts or RPA where there is no API." },
+          "3": { "title": "Human-in-the-loop steps", "body": "Approvals and exceptions routed to the right person, with the context they need to decide quickly." },
+          "4": { "title": "Monitoring and alerts", "body": "Every run logged. Failures alert an owner within minutes, with a clear way to retry." }
+        },
+        "useCases": {
+          "1": { "title": "Finance operations", "body": "Invoice intake, reconciliation, expense checks and month-end close." },
+          "2": { "title": "Order to cash", "body": "Orders captured, validated, fulfilled and invoiced without re-keying." },
+          "3": { "title": "Employee onboarding", "body": "Accounts, equipment, training and paperwork triggered from one HR record." }
+        },
+        "faq": {
+          "1": { "q": "Do you use RPA?", "a": "When a system has no usable API, yes. Otherwise we prefer API-based automation, because it is faster and breaks less often." },
+          "2": { "q": "Which automation tools do you work with?", "a": "n8n, Temporal, Power Automate, UiPath, Zapier and custom code. We recommend based on volume, complexity, cost and what your team can maintain." },
+          "3": { "q": "How do we know the automation is working?", "a": "Each workflow has a dashboard with runs, failures and time saved, and alerts to a named owner when something needs attention." }
+        }
+      },
+      "systemsIntegration": {
+        "meta": {
+          "title": "Systems integration",
+          "description": "Integration of ERP, CRM, e-commerce, finance and custom systems through APIs, events and middleware, built to be monitored and maintained."
+        },
+        "name": "Systems Integration",
+        "summary": "Your systems, talking to each other reliably.",
+        "title": "One source of truth across your systems",
+        "lede": "We connect ERP, CRM, e-commerce, finance and in-house systems so data flows once, correctly, and you can see when it doesn’t.",
+        "problem": "Each new tool adds another island of data. Point-to-point connections multiply until nobody knows which system is right. Integration done well means clear ownership of data, documented contracts between systems and monitoring.",
+        "deliverables": {
+          "1": { "title": "Integration architecture", "body": "Which system owns which data, how changes flow, and how failures are handled." },
+          "2": { "title": "Connectors and APIs", "body": "Built on APIs, webhooks or events, with retries, idempotency and versioning." },
+          "3": { "title": "Data mapping and migration", "body": "Field mappings, transformations and one-off migrations, validated against real records." },
+          "4": { "title": "Operations runbook", "body": "Monitoring, alerting and documentation your team can use without us." }
+        },
+        "useCases": {
+          "1": { "title": "ERP and e-commerce", "body": "Products, stock, orders and invoices in sync across shop and ERP." },
+          "2": { "title": "CRM and billing", "body": "Deals, contracts and invoices connected, so sales and finance see the same numbers." },
+          "3": { "title": "Legacy modernisation", "body": "Wrap older systems in clean APIs so new tools can use them safely." }
+        },
+        "faq": {
+          "1": { "q": "Can you integrate with our legacy system?", "a": "Usually yes. If it has a database, files or a user interface, there is a way. We choose the least fragile option and document its limits." },
+          "2": { "q": "Do you use an integration platform or custom code?", "a": "Both. For high volume or complex logic we write code; for simpler flows an integration platform can be cheaper to run. We explain the trade-off for your case." },
+          "3": { "q": "What happens when an integration fails?", "a": "Messages are retried automatically, failures are queued rather than lost, and an owner is alerted with the details needed to fix it." }
+        }
+      },
+      "dataPipelines": {
+        "meta": {
+          "title": "Data pipelines and analytics engineering",
+          "description": "Reliable data pipelines, warehouses and models that turn operational data into trusted reporting and feed your AI systems."
+        },
+        "name": "Data Pipelines",
+        "summary": "Trusted data for reporting and AI, delivered on schedule.",
+        "title": "Data you can trust, where you need it",
+        "lede": "We build pipelines that collect, clean and model your data, so reports agree with each other and AI systems have something reliable to work with.",
+        "problem": "Every department has its own numbers. Reports break when a source changes. AI projects stall because the data isn’t ready. Solid pipelines are the foundation under both analytics and AI.",
+        "deliverables": {
+          "1": { "title": "Data platform setup", "body": "A warehouse or lakehouse sized to your volume and budget." },
+          "2": { "title": "Pipelines with tests", "body": "Ingestion and transformations with data quality checks that stop bad data early." },
+          "3": { "title": "Business data models", "body": "Shared definitions for customers, orders, revenue and other core metrics." },
+          "4": { "title": "Dashboards and data products", "body": "Reporting and data feeds for teams, customers and AI systems." }
+        },
+        "useCases": {
+          "1": { "title": "Single view of the customer", "body": "One record per customer, combining sales, support and product data." },
+          "2": { "title": "Management reporting", "body": "Daily numbers the leadership team agrees on, without spreadsheet work." },
+          "3": { "title": "AI-ready data", "body": "Clean, documented datasets for forecasting, recommendations and RAG systems." }
+        },
+        "faq": {
+          "1": { "q": "Which data platforms do you use?", "a": "BigQuery, Snowflake, PostgreSQL and lakehouse setups, with dbt, Airflow or Dagster. We recommend based on your volume, skills and cloud." },
+          "2": { "q": "Can you work with our existing BI tool?", "a": "Yes. We feed Power BI, Looker, Metabase, Tableau and others, and often fix the models underneath an existing tool." },
+          "3": { "q": "How do you handle personal data?", "a": "We minimise and pseudonymise where possible, control access by role, and keep data in the region your regulations require." }
+        }
+      },
+      "internalTools": {
+        "meta": {
+          "title": "Internal tools development",
+          "description": "Custom internal tools, admin panels and operations dashboards that replace spreadsheets and make teams faster."
+        },
+        "name": "Internal Tools",
+        "summary": "Purpose-built tools that replace spreadsheets.",
+        "title": "Replace the spreadsheet that runs your business",
+        "lede": "We build the admin panels, operations dashboards and workflow apps your team needs, quickly, and with the same quality as customer software.",
+        "problem": "Critical processes often run on spreadsheets and email because off-the-shelf software doesn’t fit. They work until the person who built them leaves or the volume doubles.",
+        "deliverables": {
+          "1": { "title": "Workflow and UX design", "body": "Designed with the people who will use it every day." },
+          "2": { "title": "Web application", "body": "Secure, fast, role-based access, connected to your existing systems." },
+          "3": { "title": "Audit trail", "body": "Who changed what and when, built in from the start." },
+          "4": { "title": "Handover and support", "body": "Documentation and training, plus optional support after launch." }
+        },
+        "useCases": {
+          "1": { "title": "Operations control room", "body": "Live view of orders, shipments or cases, with actions one click away." },
+          "2": { "title": "Approval and case management", "body": "Requests, reviews and decisions tracked from start to finish." },
+          "3": { "title": "Customer and partner portals", "body": "Self-service access to status, documents and requests." }
+        },
+        "faq": {
+          "1": { "q": "Should we use a low-code tool instead?", "a": "Sometimes. For simple tools, low-code is faster and cheaper. When you need complex logic, performance or fine-grained security, custom code pays off. We’ll tell you which fits." },
+          "2": { "q": "How quickly can we have a first version?", "a": "A focused first version usually takes four to eight weeks, depending on integrations." },
+          "3": { "q": "Can our team maintain it after handover?", "a": "Yes. We use mainstream technology, write documentation and can train your developers." }
+        }
+      }
+    }
+  },
+  "startups": {
+    "meta": {
+      "title": "Startup partnership",
+      "description": "A senior build partner for funded startups: MVP and scale-up engineering, investor readiness and ioclay Ventures."
+    },
+    "hub": {
+      "eyebrow": "For founders",
+      "title": "A senior team for the moments that decide your startup",
+      "lede": "Building the first version, preparing for diligence, scaling after a raise. We work with funded founders as a technical partner, not a vendor.",
+      "tracksTitle": "Three ways we partner",
+      "whoTitle": "Who we work with",
+      "who": {
+        "1": "Pre-seed to Series A founders with funding or a committed raise",
+        "2": "Non-technical founders who need a technical co-founder’s judgement",
+        "3": "Technical founders who need to move faster than hiring allows",
+        "4": "Investors and accelerators who want a reliable partner for portfolio companies"
+      }
+    },
+    "tracks": {
+      "build": {
+        "meta": {
+          "title": "Build with us: MVP and scale-up engineering",
+          "description": "MVP development and scale-up engineering for funded startups, including technical co-founder as a service."
+        },
+        "name": "Build With Us",
+        "summary": "MVPs, scaling and a technical co-founder as a service.",
+        "eyebrow": "Build With Us",
+        "title": "Your MVP in weeks, built to survive success",
+        "lede": "We scope the smallest product that proves your idea, build it with production standards, and stay to scale it when the traction comes.",
+        "offerTitle": "What you get",
+        "offer": {
+          "1": { "title": "MVP development", "body": "Scoped to your next milestone, usually live in eight to twelve weeks." },
+          "2": { "title": "Technical co-founder as a service", "body": "Senior technical leadership for architecture, hiring and investor conversations, part-time." },
+          "3": { "title": "Scale-up engineering", "body": "Performance, reliability and new features after product-market fit, alongside your growing team." },
+          "4": { "title": "Team transition", "body": "We help you hire your own engineers and hand over cleanly when you’re ready." }
+        }
+      },
+      "investorReadiness": {
+        "meta": {
+          "title": "Investor readiness for startups",
+          "description": "Technical due-diligence preparation, product roadmaps and pitch-ready demos that help startups raise with confidence."
+        },
+        "name": "Investor Readiness",
+        "summary": "Tech diligence prep, roadmaps and pitch-ready demos.",
+        "eyebrow": "Investor Readiness",
+        "title": "Walk into technical due diligence prepared",
+        "lede": "Investors look at your technology, team and roadmap. We help you find the weak spots first, fix what matters, and present the rest with confidence.",
+        "offerTitle": "What you get",
+        "offer": {
+          "1": { "title": "Technical due-diligence review", "body": "An independent review of architecture, code quality, security and scalability, with a prioritised fix list." },
+          "2": { "title": "Product and technology roadmap", "body": "A roadmap that connects the raise to milestones, hires and technical bets." },
+          "3": { "title": "Pitch-ready demos", "body": "A stable, compelling demo of the product, including AI features that work every time." },
+          "4": { "title": "Data room preparation", "body": "Architecture documents, IP and licence inventory, security posture and team overview." }
+        }
+      },
+      "ventures": {
+        "meta": {
+          "title": "ioclay Ventures",
+          "description": "ioclay Ventures selectively invests in early-stage startups where our engineering can make a difference."
+        },
+        "name": "ioclay Ventures",
+        "summary": "Selective investment in early-stage startups.",
+        "eyebrow": "ioclay Ventures",
+        "title": "Selective investment, backed by engineering",
+        "lede": "For a small number of early-stage companies each year, we go beyond building. ioclay Ventures invests where our engineering can make a measurable difference.",
+        "thesisTitle": "Investment thesis",
+        "thesis": "We look for founders solving painful, specific problems with software and AI, in markets we understand. We prefer companies where a strong engineering partner changes the odds.",
+        "lookForTitle": "What we look for",
+        "lookFor": {
+          "1": "A founding team with deep knowledge of the problem",
+          "2": "Early evidence that customers feel the pain and will pay",
+          "3": "A product where AI or automation is central to the value",
+          "4": "Founders who want an engaged technical partner"
+        },
+        "applyTitle": "Apply",
+        "applyBody": "Send a short note about your company, your stage and what you need. We read every application and reply to all of them.",
+        "applyCta": "Apply to ioclay Ventures",
+        "legalNotice": "Nothing on this page is an offer of securities, investment advice or a promise of investment."
+      }
+    }
+  },
+  "industries": {
+    "meta": {
+      "title": "Industries",
+      "description": "AI and automation for fintech, e-commerce, healthcare, logistics, manufacturing and the public sector."
+    },
+    "index": {
+      "eyebrow": "Industries",
+      "title": "Built for the way your sector works",
+      "lede": "The engineering is similar everywhere. The rules, data and risks are not. We bring the patterns that work in your sector."
+    },
+    "labels": {
+      "challenges": "Common challenges",
+      "howWeHelp": "How we help",
+      "servicesUsed": "Services we apply here"
+    },
+    "items": {
+      "fintech": {
+        "name": "Fintech",
+        "meta": { "title": "AI and automation for fintech", "description": "AI agents, automation and data pipelines for fintech companies, built with compliance, auditability and security in mind." },
+        "title": "Fintech: faster operations, stronger controls",
+        "lede": "Onboarding, compliance and operations at the speed your customers expect, with the audit trail regulators require.",
+        "challenges": { "1": "Manual KYC and onboarding checks slow growth", "2": "Reconciliation and reporting depend on spreadsheets", "3": "Every new feature must pass security and compliance review" },
+        "help": { "1": "Document extraction and agent-assisted onboarding with human approval", "2": "Automated reconciliation and regulatory reporting pipelines", "3": "Secure architecture, audit logging and access control by design" }
+      },
+      "ecommerce": {
+        "name": "E-commerce",
+        "meta": { "title": "AI and automation for e-commerce", "description": "Integrations, AI customer service and data pipelines for e-commerce and retail brands." },
+        "title": "E-commerce: connected operations, smarter service",
+        "lede": "Keep shop, stock, fulfilment and finance in sync, and give customers fast, accurate answers.",
+        "challenges": { "1": "Orders, stock and invoices drift between systems", "2": "Support volume spikes with every campaign", "3": "Product data is inconsistent across channels" },
+        "help": { "1": "ERP, marketplace and shop integrations with monitoring", "2": "AI support agents that resolve routine questions and hand over the rest", "3": "Automated product content and catalogue quality checks" }
+      },
+      "healthcare": {
+        "name": "Healthcare",
+        "meta": { "title": "AI and automation for healthcare", "description": "Knowledge systems, data pipelines and automation for healthcare providers and health tech, with privacy built in." },
+        "title": "Healthcare: less paperwork, more time for care",
+        "lede": "Reduce administrative load and make clinical and operational knowledge easy to find, without compromising privacy.",
+        "challenges": { "1": "Staff spend hours on documentation and admin", "2": "Guidelines and procedures are hard to find when needed", "3": "Patient data is sensitive and strictly regulated" },
+        "help": { "1": "Automation for scheduling, intake and claims workflows", "2": "Permission-aware knowledge systems for guidelines and procedures", "3": "Privacy-first architecture with data kept in the required region" }
+      },
+      "logistics": {
+        "name": "Logistics",
+        "meta": { "title": "AI and automation for logistics", "description": "Process automation, internal tools and AI agents for logistics, freight and supply chain operations." },
+        "title": "Logistics: fewer manual touches per shipment",
+        "lede": "Documents, bookings and exceptions handled automatically, with your team focused on the shipments that need them.",
+        "challenges": { "1": "Shipping documents arrive in every format", "2": "Status updates are chased by phone and email", "3": "Exceptions are found late, when they are expensive" },
+        "help": { "1": "AI document extraction for bills of lading, invoices and customs forms", "2": "Integrations with carriers, TMS and customer systems", "3": "Operations dashboards that surface exceptions early" }
+      },
+      "manufacturing": {
+        "name": "Manufacturing",
+        "meta": { "title": "AI and automation for manufacturing", "description": "Systems integration, automation and knowledge systems for manufacturers." },
+        "title": "Manufacturing: connected data from order to shop floor",
+        "lede": "Link ERP, production and quality data, and put technical knowledge in the hands of every operator.",
+        "challenges": { "1": "ERP, MES and quality systems don’t share data", "2": "Technical knowledge sits with a few experienced people", "3": "Planning relies on manual reports" },
+        "help": { "1": "Integration between ERP, production and quality systems", "2": "Knowledge systems for manuals, procedures and maintenance history", "3": "Automated reporting and data pipelines for planning" }
+      },
+      "publicSector": {
+        "name": "Public sector",
+        "meta": { "title": "AI and automation for the public sector", "description": "Knowledge systems, internal tools and AI strategy for public sector organisations and NGOs." },
+        "title": "Public sector: better service with the same resources",
+        "lede": "Help staff and citizens find answers faster and remove manual steps from casework, with transparency and accountability.",
+        "challenges": { "1": "Case volumes grow faster than teams", "2": "Policies and rules are complex and change often", "3": "Systems must be transparent, accessible and accountable" },
+        "help": { "1": "Case management tools and workflow automation", "2": "Knowledge systems that cite the rule behind every answer", "3": "AI strategy and governance aligned with public accountability" }
+      }
+    }
+  },
+  "work": {
+    "meta": {
+      "title": "Work and case studies",
+      "description": "Case studies of AI, automation and startup engineering projects by ioclay: the problem, our approach and measurable results."
+    },
+    "index": {
+      "eyebrow": "Work",
+      "title": "Case studies",
+      "lede": "Each case study follows the same structure: the problem, the approach and the measured result.",
+      "empty": "Case studies are being prepared with our clients’ approval."
+    },
+    "labels": {
+      "client": "Client",
+      "sector": "Sector",
+      "services": "Services",
+      "challenge": "Challenge",
+      "solution": "Solution",
+      "stack": "Stack",
+      "results": "Results",
+      "problem": "Problem",
+      "approach": "Approach",
+      "result": "Result",
+      "previous": "Previous case study",
+      "next": "Next case study",
+      "readCase": "Read case study"
+    }
+  },
+  "insights": {
+    "meta": {
+      "title": "Insights",
+      "description": "Practical writing on AI agents, automation, data and startup engineering from the ioclay team."
+    },
+    "index": {
+      "eyebrow": "Insights",
+      "title": "Practical notes on AI and automation",
+      "lede": "What we learn building real systems, written for the people who decide and the people who build.",
+      "empty": "Our first articles are in the works.",
+      "allCategories": "All topics"
+    },
+    "categories": {
+      "ai": "AI",
+      "automation": "Automation",
+      "startups": "Startups",
+      "engineering": "Engineering"
+    },
+    "labels": {
+      "by": "By {author}",
+      "published": "Published {date}",
+      "readingTime": "{minutes} min read",
+      "category": "Topic",
+      "categoryTitle": "Articles about {category}",
+      "authorTitle": "Articles by {author}",
+      "draft": "Draft outline. Not published.",
+      "backToInsights": "Back to insights"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About ioclay",
+      "description": "Why we’re called ioclay, what we believe and why we build from Bangladesh for clients around the world."
+    },
+    "hero": {
+      "eyebrow": "About",
+      "title": "From 1 and 0, we shape anything",
+      "lede": "ioclay is an engineering company. We help businesses put AI and automation to work, and we help founders build the companies they have in mind."
+    },
+    "name": {
+      "title": "The name",
+      "io": "“io” reads as the binary number 10: the 1 and the 0 that everything digital is built from.",
+      "clay": "Clay is material you can shape into anything.",
+      "together": "Together they describe what we do: we take raw digital potential and shape it into whatever a business needs."
+    },
+    "mission": {
+      "title": "Mission",
+      "body": "Make advanced technology useful for businesses of every size, by engineering it carefully and explaining it plainly."
+    },
+    "leadership": {
+      "title": "Leadership",
+      "lede": "The people accountable for every engagement."
+    },
+    "bangladesh": {
+      "eyebrow": "Why Bangladesh",
+      "title": "A deliberate choice, not a discount",
+      "lede": "We are headquartered in Dhaka because it lets us build a strong team and serve clients across time zones.",
+      "talent": { "title": "Deep engineering talent", "body": "Bangladesh produces thousands of computer science graduates every year, and has a fast-growing software and IT services sector. We hire selectively from that pool and invest in our people." },
+      "timezones": { "title": "Time-zone coverage", "body": "At GMT+6 we overlap with the working day in the Gulf, Europe and East Asia, and can hand work over to North America overnight." },
+      "value": { "title": "Value without compromise", "body": "Our cost base lets us put senior people on your project at a price that works for SMEs and startups. The engineering standards are the same as anywhere." }
+    },
+    "values": {
+      "title": "What we value",
+      "1": { "title": "Plain speaking", "body": "We say what we think, including when the answer is “don’t build this”." },
+      "2": { "title": "Craft", "body": "Readable code, tested systems and documentation someone can use in two years." },
+      "3": { "title": "Ownership", "body": "We treat your outcomes as ours and stay accountable after launch." },
+      "4": { "title": "Respect for data", "body": "Your data and your customers’ data are handled as if they were our own." }
+    },
+    "presence": {
+      "title": "Global presence",
+      "lede": "Headquartered in Dhaka, working with clients worldwide."
+    }
+  },
+  "careers": {
+    "meta": {
+      "title": "Careers at ioclay",
+      "description": "Join ioclay to build AI and automation systems for clients worldwide. See our culture, how we hire and open roles."
+    },
+    "hero": {
+      "eyebrow": "Careers",
+      "title": "Build things that matter, carefully",
+      "lede": "We are engineers, designers and specialists who like hard problems and clear thinking. If you care about craft and outcomes, we’d like to hear from you."
+    },
+    "culture": {
+      "title": "How we work together",
+      "1": { "title": "Small teams, real ownership", "body": "You work directly with clients and own your part of the system from design to production." },
+      "2": { "title": "Learning on the job", "body": "Time and budget for learning, and colleagues who review your work carefully." },
+      "3": { "title": "Global work from Dhaka", "body": "Projects for clients across Europe, the Gulf, Asia and North America." },
+      "4": { "title": "Sustainable pace", "body": "We plan well so that late nights are rare, not a culture." }
+    },
+    "roles": {
+      "title": "Open roles",
+      "empty": "No open roles right now. Send us a short note and your portfolio; we keep strong profiles on file.",
+      "location": "Location",
+      "type": "Employment type",
+      "apply": "Apply for this role",
+      "speculative": "Send an open application",
+      "responsibilities": "What you’ll do",
+      "requirements": "What you bring",
+      "back": "All roles"
+    },
+    "hiring": {
+      "title": "How we hire",
+      "1": "Short intro call",
+      "2": "Practical exercise, paid if it takes more than two hours",
+      "3": "Technical conversation with the team",
+      "4": "Meet the leadership and receive an offer"
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact ioclay",
+      "description": "Tell us about your project. We’ll reply with honest advice on whether AI or automation can help, and what it would take."
+    },
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Let’s talk about your project",
+      "lede": "Tell us what you want to achieve. An engineer reads every message."
+    },
+    "form": {
+      "title": "Project enquiry",
+      "name": "Full name",
+      "email": "Work email",
+      "company": "Company",
+      "country": "Country",
+      "countryPlaceholder": "Select your country",
+      "service": "What can we help with?",
+      "servicePlaceholder": "Select a service",
+      "budget": "Budget range",
+      "budgetPlaceholder": "Select a range",
+      "message": "Your message",
+      "messageHint": "What is the problem, and what would success look like?",
+      "consent": "I agree that ioclay may use these details to respond to my enquiry, as described in the <link>privacy policy</link>.",
+      "submit": "Send message",
+      "sending": "Sending",
+      "honeypot": "Leave this field empty",
+      "services": {
+        "ai": "AI for Business",
+        "automation": "Automation",
+        "startupBuild": "Startup: build with us",
+        "startupInvestor": "Startup: investor readiness",
+        "ventures": "ioclay Ventures",
+        "other": "Something else"
+      },
+      "budgets": {
+        "under": "Under {amount}",
+        "range": "{from} to {to}",
+        "over": "Over {amount}",
+        "unsure": "Not sure yet"
+      }
+    },
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address, like name@company.com.",
+      "tooShort": "Please write at least {min} characters.",
+      "tooLong": "Please keep this under {max} characters.",
+      "consent": "Please confirm you agree so we can respond.",
+      "generic": "Something went wrong and your message wasn’t sent. Please try again, or email us directly.",
+      "rateLimited": "Too many messages from this connection. Please wait a few minutes and try again.",
+      "spam": "Your message couldn’t be verified. Please try again.",
+      "summary": "Please fix {count, plural, one {# field} other {# fields}} before sending."
+    },
+    "success": {
+      "title": "Thank you. Your message is on its way.",
+      "body": "We’ll reply to the email you gave us. If it’s urgent, mention it in a follow-up email.",
+      "again": "Send another message"
+    },
+    "response": {
+      "title": "What happens next",
+      "body": "An engineer reads your message and replies with questions or a time to talk.",
+      "time": "We reply within {hours} working hours."
+    },
+    "booking": {
+      "title": "Prefer to talk?",
+      "body": "Pick a 30-minute slot that suits you.",
+      "cta": "Book a call"
+    },
+    "offices": {
+      "title": "Offices",
+      "localTime": "Local time in {city}",
+      "hq": "Headquarters"
+    }
+  },
+  "legal": {
+    "draftNotice": "Draft. This page must be reviewed and completed by a qualified lawyer before the site goes live.",
+    "lastUpdated": "Last updated: {date}",
+    "privacy": {
+      "meta": { "title": "Privacy policy", "description": "How ioclay collects, uses and protects personal data." },
+      "title": "Privacy policy",
+      "sections": {
+        "1": { "title": "Who we are", "body": "This website is operated by ioclay. Our legal entity and registered address are listed in the imprint." },
+        "2": { "title": "What we collect", "body": "Data you send us through the contact or newsletter forms (name, work email, company, country, message), and, only with your consent, anonymous usage statistics." },
+        "3": { "title": "Why we use it", "body": "To answer your enquiry, to send the newsletter you asked for, and to understand how the site is used so we can improve it." },
+        "4": { "title": "Legal bases", "body": "Your consent, steps taken at your request before a contract, and our legitimate interest in running a secure website." },
+        "5": { "title": "Processors and transfers", "body": "We use hosting, email delivery and analytics providers. Where data leaves your region, we rely on appropriate safeguards." },
+        "6": { "title": "How long we keep it", "body": "Enquiries are kept for as long as needed to respond and follow up, then deleted. Newsletter data is deleted when you unsubscribe." },
+        "7": { "title": "Your rights", "body": "You can request access, correction, deletion, restriction or a copy of your data, object to processing and withdraw consent at any time." },
+        "8": { "title": "Contact", "body": "Send privacy requests to the email address listed in the imprint." }
+      }
+    },
+    "cookies": {
+      "meta": { "title": "Cookie policy", "description": "Which cookies the ioclay website uses and how to control them." },
+      "title": "Cookie policy",
+      "sections": {
+        "1": { "title": "Essential storage", "body": "NEXT_LOCALE remembers your language choice. Your theme preference and cookie choice are stored in your browser’s local storage. These are needed for the site to work as you expect." },
+        "2": { "title": "Analytics (optional)", "body": "If you accept analytics, we load a privacy-friendly analytics script that does not use cookies or collect personal data. It stays off until you agree." },
+        "3": { "title": "Changing your choice", "body": "Use the cookie settings link in the footer at any time." }
+      }
+    },
+    "terms": {
+      "meta": { "title": "Terms of use", "description": "Terms for using the ioclay website." },
+      "title": "Terms of use",
+      "sections": {
+        "1": { "title": "Use of this website", "body": "The content of this site is for general information. It is not professional advice for your specific situation." },
+        "2": { "title": "Intellectual property", "body": "The ioclay name, logo and site content belong to ioclay unless stated otherwise." },
+        "3": { "title": "Liability", "body": "We take care to keep the content accurate but cannot guarantee it is complete or current." },
+        "4": { "title": "Governing law", "body": "To be confirmed by legal counsel." }
+      }
+    },
+    "imprint": {
+      "meta": { "title": "Imprint", "description": "Legal information about the operator of the ioclay website." },
+      "title": "Imprint",
+      "sections": {
+        "1": { "title": "Operator", "body": "Legal entity name, registered address and registration details are listed below." },
+        "2": { "title": "Represented by", "body": "Managing directors or authorised representatives." },
+        "3": { "title": "Contact", "body": "Email and telephone number." },
+        "4": { "title": "Registration and tax", "body": "Commercial register, registration number and VAT or tax identification, where applicable." },
+        "5": { "title": "Responsible for content", "body": "Name and address of the person responsible for editorial content." }
+      }
+    }
+  },
+  "search": {
+    "meta": { "title": "Search", "description": "Search ioclay services, industries and insights." },
+    "title": "Search",
+    "label": "Search the site",
+    "placeholder": "Try “RAG”, “automation” or “MVP”",
+    "submit": "Search",
+    "results": "{count, plural, =0 {No results} one {# result} other {# results}} for “{query}”",
+    "hint": "Search services, industries, startup programmes and insights."
+  },
+  "errors": {
+    "notFound": {
+      "meta": "Page not found",
+      "code": "404",
+      "title": "This page doesn’t exist, or it moved.",
+      "body": "Check the address, or start again from one of these pages.",
+      "home": "Go to the homepage",
+      "contact": "Contact us"
+    },
+    "server": {
+      "code": "500",
+      "title": "Something went wrong on our side.",
+      "body": "We’ve been notified. Please try again in a moment.",
+      "retry": "Try again",
+      "home": "Go to the homepage"
+    }
+  },
+  "consent": {
+    "title": "Cookies and analytics",
+    "body": "We use essential storage to remember your language and theme. With your permission, we also use privacy-friendly analytics without cookies. You can change this at any time.",
+    "accept": "Allow analytics",
+    "reject": "Essential only",
+    "policy": "Cookie policy"
+  },
+  "testimonial": {
+    "quoteLabel": "Testimonial"
+  }
+}

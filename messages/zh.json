@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "siteDescription": "ioclay 为全球企业打造 AI 系统、自动化方案和初创公司产品。资深工程团队立足孟加拉国，按您的时区协同工作。",
+    "titleSuffix": "ioclay",
+    "ogTagline": "从 1 和 0 出发，塑造一切。"
+  },
+  "common": {
+    "skipToContent": "跳到主要内容",
+    "menu": "菜单",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "close": "关闭",
+    "language": "语言",
+    "chooseLanguage": "选择语言",
+    "theme": "主题",
+    "switchToLight": "切换到浅色主题",
+    "switchToDark": "切换到深色主题",
+    "home": "首页",
+    "breadcrumb": "面包屑导航",
+    "learnMore": "了解更多",
+    "learnMoreAbout": "了解更多关于{name}",
+    "readMore": "继续阅读",
+    "viewAll": "查看全部",
+    "startProject": "开始项目",
+    "forStartups": "面向初创公司",
+    "bookCall": "预约通话",
+    "contactUs": "联系我们",
+    "next": "下一页",
+    "previous": "上一页",
+    "comingSoon": "即将推出",
+    "loading": "加载中",
+    "required": "必填",
+    "optional": "选填",
+    "pauseMotion": "暂停动画",
+    "playMotion": "播放动画",
+    "opensInNewTab": "在新标签页中打开"
+  },
+  "nav": {
+    "primary": "主导航",
+    "services": "服务",
+    "servicesOverview": "全部服务",
+    "ai": "企业 AI",
+    "aiShort": "AI 战略、智能体、知识系统和 AI 产品。",
+    "automation": "自动化",
+    "automationShort": "流程、系统集成、数据管道和内部工具。",
+    "startups": "初创公司",
+    "startupsShort": "开发伙伴、融资准备和 ioclay Ventures。",
+    "industries": "行业",
+    "work": "案例",
+    "insights": "洞察",
+    "about": "关于我们",
+    "careers": "加入我们",
+    "contact": "联系",
+    "search": "搜索"
+  },
+  "footer": {
+    "tagline": "从 1 和 0 出发，塑造一切。",
+    "summary": "为全球企业提供 AI、自动化和初创公司工程服务。总部位于孟加拉国。",
+    "company": "公司",
+    "services": "服务",
+    "startups": "初创公司",
+    "legal": "法律信息",
+    "offices": "办公地点",
+    "follow": "关注我们",
+    "newsletter": {
+      "title": "实践笔记",
+      "description": "当我们发布有关 AI 和自动化的实用内容时，会发送一封简短邮件。每月最多一次。",
+      "emailLabel": "工作邮箱",
+      "submit": "订阅",
+      "success": "感谢订阅。",
+      "error": "操作未成功，请稍后再试。",
+      "invalid": "请输入有效的电子邮件地址。",
+      "privacy": "您的邮箱仅用于发送简报，可随时退订。"
+    },
+    "rights": "© {year} ioclay。保留所有权利。",
+    "cookieSettings": "Cookie 设置"
+  },
+  "offices": { "dhaka": "孟加拉国达卡", "dhakaCity": "达卡", "hq": "总部" },
+  "contact": {
+    "form": { "honeypot": "请勿填写此字段" },
+    "offices": { "localTime": "{city}当地时间" }
+  },
+  "consent": {
+    "title": "Cookie 与统计分析",
+    "body": "我们使用必要的本地存储来记住您的语言和主题。在您同意后，我们还会使用不依赖 Cookie、注重隐私的统计分析。您可以随时更改。",
+    "accept": "允许统计分析",
+    "reject": "仅必要",
+    "policy": "Cookie 政策"
+  },
+  "errors": {
+    "notFound": {
+      "meta": "页面未找到",
+      "title": "此页面不存在或已被移动。",
+      "body": "请检查网址，或从以下页面重新开始。",
+      "home": "返回首页",
+      "contact": "联系我们"
+    },
+    "server": {
+      "title": "我们这边出了点问题。",
+      "body": "我们已收到通知，请稍后再试。",
+      "retry": "重试",
+      "home": "返回首页"
+    }
+  }
+}

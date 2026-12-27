@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark" data-glaze="cobalt">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ioclay hero prototype</title>
+<style>
+  /* ── Stoneware palette ─────────────────────────────────────────────
+     One warm-grey family built around the clay (#8E8983), plus muted
+     earth-tone signals. Actions are bone-on-dark / ink-on-light. */
+  :root {
+    --stone-50: #f6f5f3; --stone-100: #eceae6; --stone-200: #dcd8d2; --stone-300: #c2bdb6;
+    --stone-400: #a6a19a; --stone-500: #8e8983; --stone-600: #75716c; --stone-700: #5b5853;
+    --stone-800: #3f3d3a; --stone-900: #262523; --stone-950: #161514;
+    --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  :root, [data-theme="dark"] {
+    --bg: #0b0b0a; --surface: var(--stone-950); --surface-2: var(--stone-900);
+    --fg: #f2f0ec; --muted: var(--stone-400); --clay: var(--stone-500);
+    --line: rgba(242, 240, 236, 0.10); --line-strong: var(--stone-600);
+    --action: #ece8e2; --action-hover: #ffffff; --action-active: var(--stone-200); --action-ink: #0b0b0a;
+    --link: var(--stone-200); --link-hover: #ffffff; --focus: var(--stone-200);
+    --success: #8fb89a; --warning: #d9b26f; --error: #e08a7b; --info: #93a8c4;
+    color-scheme: dark;
+  }
+  [data-theme="light"] {
+    --bg: var(--stone-50); --surface: #ffffff; --surface-2: var(--stone-100);
+    --fg: var(--stone-950); --muted: var(--stone-700); --clay: var(--stone-500);
+    --line: rgba(22, 21, 20, 0.12); --line-strong: var(--stone-500);
+    --action: #1f1e1c; --action-hover: #000000; --action-active: var(--stone-800); --action-ink: #ffffff;
+    --link: var(--stone-900); --link-hover: #000000; --focus: #1f1e1c;
+    --success: #3e6b4c; --warning: #8a5f12; --error: #a8402f; --info: #3f5a80;
+    color-scheme: light;
+  }
+  /* ── Glaze accent: one colour on top of the stoneware ── */
+  html[data-glaze="cobalt"]  { --glaze: #5b7cfa; --accent: #5b7cfa; --accent-hover: #7b95ff; --accent-ink: #0b0b0a; --accent-text: #8fa5ff; }
+  html[data-glaze="celadon"] { --glaze: #8dbfae; --accent: #8dbfae; --accent-hover: #a6d1c2; --accent-ink: #0b0b0a; --accent-text: #8dbfae; }
+  html[data-glaze="ember"]   { --glaze: #e8743f; --accent: #e8743f; --accent-hover: #f08a5a; --accent-ink: #0b0b0a; --accent-text: #f0956a; }
+  html[data-glaze="cobalt"][data-theme="light"]  { --accent: #2b4bc4; --accent-hover: #1f3a9e; --accent-ink: #ffffff; --accent-text: #2b4bc4; }
+  html[data-glaze="celadon"][data-theme="light"] { --accent: #2f6b5a; --accent-hover: #24574a; --accent-ink: #ffffff; --accent-text: #2f6b5a; }
+  html[data-glaze="ember"][data-theme="light"]   { --accent: #a9461c; --accent-hover: #8c3814; --accent-ink: #ffffff; --accent-text: #a9461c; }
+  html[data-glaze] {
+    --action: var(--accent); --action-hover: var(--accent-hover); --action-ink: var(--accent-ink);
+    --action-active: color-mix(in srgb, var(--accent) 82%, var(--bg));
+    --link: var(--accent-text); --link-hover: var(--fg); --focus: var(--accent-text);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font); transition: background .3s ease, color .3s ease; }
+  a { color: var(--link); text-underline-offset: 3px; }
+  a:hover { color: var(--link-hover); }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+  /* ── Hero ── */
+  .hero { position: relative; min-height: 100svh; overflow: hidden; isolation: isolate; }
+  .hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; }
+  .fallback { position: absolute; inset: 0; z-index: -2; display: none;
+    background: radial-gradient(40% 50% at 70% 50%, color-mix(in srgb, var(--clay) 40%, transparent), transparent 70%), var(--bg); }
+  .no-webgl .fallback { display: block; }
+
+  header { position: absolute; inset-inline: 0; top: 0; display: flex; align-items: center; justify-content: space-between;
+    padding: 20px clamp(16px, 4vw, 48px); border-bottom: 1px solid var(--line); }
+  .wordmark { font-weight: 650; font-size: 22px; letter-spacing: -0.02em; text-decoration: none; color: var(--fg); }
+  .wordmark b { color: var(--accent-text); font-weight: inherit; }
+  nav { display: flex; gap: 28px; font-size: 14px; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--fg); }
+  @media (max-width: 760px) { nav { display: none; } }
+
+  .content { position: relative; max-width: 1280px; margin: 0 auto; min-height: 100svh;
+    display: flex; flex-direction: column; justify-content: center; padding: 120px clamp(16px, 4vw, 48px); }
+  .copy { max-width: 540px; }
+  .eyebrow { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-text); margin: 0 0 20px; }
+  h1 { font-size: clamp(2.4rem, 1.4rem + 4vw, 4.6rem); line-height: 1.02; letter-spacing: -0.035em; margin: 0 0 24px; font-weight: 650; }
+  .lede { font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem); line-height: 1.55; color: var(--muted); margin: 0 0 36px; max-width: 46ch; }
+  .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .decode { position: absolute; z-index: 0; font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em;
+    color: var(--muted); inset-inline-end: clamp(16px, 4vw, 48px); top: 88px; transition: opacity .4s ease; margin: 0; }
+  .decode b { color: var(--accent-text); font-weight: 500; }
+  @media (max-width: 760px) {
+    .content { justify-content: flex-end; padding-bottom: 150px; }
+    .hero::after { content: ""; position: absolute; inset: 45% 0 0; z-index: -1;
+      background: linear-gradient(to bottom, transparent, var(--bg) 50%); pointer-events: none; }
+  }
+
+  /* ── Buttons ── */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px;
+    border-radius: 999px; font: 600 15px/1 var(--font); text-decoration: none; cursor: pointer;
+    border: 1px solid transparent; transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease; }
+  .btn-primary { background: var(--action); color: var(--action-ink); }
+  .btn-primary:hover, .btn-primary.is-hover { background: var(--action-hover); color: var(--action-ink); transform: translateY(-1px); }
+  .btn-primary:active, .btn-primary.is-active { background: var(--action-active); transform: none; }
+  .btn-secondary { background: transparent; color: var(--fg); border-color: var(--line-strong); }
+  .btn-secondary:hover, .btn-secondary.is-hover { background: var(--surface-2); color: var(--fg); border-color: var(--fg); }
+  .btn-secondary:active, .btn-secondary.is-active { background: var(--surface); }
+  .btn.is-focus { outline: 2px solid var(--focus); outline-offset: 3px; }
+  .btn:disabled, .btn[aria-disabled="true"] { background: var(--surface-2); color: var(--stone-600); border-color: transparent; cursor: not-allowed; transform: none; }
+  .spinner { width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor; border-inline-end-color: transparent; animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 2.4s; } }
+
+  /* ── Palette & states sheet ── */
+  .sheet { max-width: 1280px; margin: 0 auto; padding: 96px clamp(16px, 4vw, 48px) 160px; border-top: 1px solid var(--line); }
+  .sheet h2 { font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem); letter-spacing: -0.02em; margin: 0 0 8px; }
+  .sheet > p { color: var(--muted); margin: 0 0 48px; max-width: 60ch; line-height: 1.55; }
+  .sheet h3 { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin: 48px 0 16px; }
+  .scale { display: grid; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); gap: 8px; }
+  .chip { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+  .chip i { display: block; height: 56px; }
+  .chip span { display: block; padding: 8px 10px; font: 12px/1.4 var(--mono); color: var(--muted); }
+  .chip span b { display: block; color: var(--fg); font-weight: 500; }
+  .states { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px 16px; align-items: start; }
+  .state { display: grid; gap: 8px; justify-items: start; }
+  .state small { font: 12px/1.3 var(--mono); color: var(--muted); }
+  .field { display: grid; gap: 6px; width: 100%; max-width: 320px; }
+  .field label { font-size: 14px; font-weight: 500; }
+  .input { width: 100%; min-height: 48px; padding: 0 14px; border-radius: 12px; font: 15px var(--font); color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line-strong); transition: border-color .15s ease; }
+  .input::placeholder { color: var(--muted); }
+  .input:hover { border-color: var(--fg); }
+  .input:focus-visible, .input.is-focus { outline: 2px solid var(--focus); outline-offset: 1px; border-color: var(--fg); }
+  .input[aria-invalid="true"] { border-color: var(--error); }
+  .msg { font-size: 13px; color: var(--muted); }
+  .msg.err { color: var(--error); }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 500;
+    border: 1px solid color-mix(in srgb, currentColor 35%, transparent); background: color-mix(in srgb, currentColor 10%, transparent); }
+  .badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .b-neutral { color: var(--fg); } .b-success { color: var(--success); } .b-warning { color: var(--warning); }
+  .b-error { color: var(--error); } .b-info { color: var(--info); }
+  .links { display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; }
+
+  /* ── Prototype-only controls ── */
+  .proto { position: fixed; inset-inline-end: 16px; bottom: 16px; z-index: 10; display: flex; flex-wrap: wrap; gap: 8px 10px;
+    align-items: center; padding: 10px 12px; border-radius: 14px; background: color-mix(in srgb, var(--surface) 90%, transparent);
+    border: 1px solid var(--line); backdrop-filter: blur(8px); font-size: 12px; color: var(--muted); max-width: calc(100vw - 32px); }
+  .swatch { width: 22px; height: 22px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; padding: 0; }
+  .swatch[aria-pressed="true"] { border-color: var(--fg); }
+  .tbtn { background: transparent; color: var(--fg); border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; cursor: pointer; font: inherit; }
+  .tbtn:hover { background: var(--surface-2); }
+  .stat { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="fallback" aria-hidden="true"></div>
+  <canvas id="clay" aria-hidden="true"></canvas>
+  <header>
+    <a class="wordmark" href="#" aria-label="ioclay home"><b>io</b>clay</a>
+    <nav aria-label="Primary">
+      <a href="#">Services</a><a href="#">Startups</a><a href="#">Work</a><a href="#">About</a><a href="#">Contact</a>
+    </nav>
+  </header>
+  <p class="decode" id="decode" aria-hidden="true"></p>
+  <div class="content">
+    <div class="copy">
+      <p class="eyebrow">AI · Automation · Startup engineering</p>
+      <h1 id="hero-title">AI and automation that ship, and keep working.</h1>
+      <p class="lede">From 1 and 0, we shape what your business needs: AI agents, automated workflows and products for funded startups. Engineered in Bangladesh, delivered worldwide.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#">Start a project <span aria-hidden="true">→</span></a>
+        <a class="btn btn-secondary" href="#">For startups</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="sheet-title">
+  <h2 id="sheet-title">Stoneware palette</h2>
+  <p>A warm-grey stoneware body with one glaze colour for everything you can act on: buttons, links, focus and highlights. Muted earth tones carry status. Switch glaze and theme in the corner to compare.</p>
+
+  <h3>Stone scale</h3>
+  <div class="scale" id="scale"></div>
+
+  <h3>Roles (current theme)</h3>
+  <div class="scale" id="roles"></div>
+
+  <h3>Primary button</h3>
+  <div class="states">
+    <div class="state"><button class="btn btn-primary">Start a project</button><small>default</small></div>
+    <div class="state"><button class="btn btn-primary is-hover">Start a project</button><small>hover</small></div>
+    <div class="state"><button class="btn btn-primary is-focus">Start a project</button><small>focus</small></div>
+    <div class="state"><button class="btn btn-primary is-active">Start a project</button><small>active</small></div>
+    <div class="state"><button class="btn btn-primary" disabled>Start a project</button><small>disabled</small></div>
+    <div class="state"><button class="btn btn-primary" aria-busy="true"><span class="spinner" aria-hidden="true"></span>Sending</button><small>loading</small></div>
+  </div>
+
+  <h3>Secondary button</h3>
+  <div class="states">
+    <div class="state"><button class="btn btn-secondary">For startups</button><small>default</small></div>
+    <div class="state"><button class="btn btn-secondary is-hover">For startups</button><small>hover</small></div>
+    <div class="state"><button class="btn btn-secondary is-focus">For startups</button><small>focus</small></div>
+    <div class="state"><button class="btn btn-secondary is-active">For startups</button><small>active</small></div>
+    <div class="state"><button class="btn btn-secondary" disabled>For startups</button><small>disabled</small></div>
+  </div>
+
+  <h3>Form fields</h3>
+  <div class="states">
+    <div class="field"><label for="f1">Work email</label><input class="input" id="f1" placeholder="name@company.com" /><span class="msg">We reply within [PLACEHOLDER] hours.</span></div>
+    <div class="field"><label for="f2">Work email</label><input class="input is-focus" id="f2" value="abir@" /><span class="msg">focus</span></div>
+    <div class="field"><label for="f3">Work email</label><input class="input" id="f3" value="abir@" aria-invalid="true" aria-describedby="f3e" /><span class="msg err" id="f3e">Enter a full email address, like name@company.com.</span></div>
+  </div>
+
+  <h3>Links and status</h3>
+  <div class="links"><a href="#">Read the case study</a><a href="#" style="color:var(--link-hover)">Hover state</a></div>
+  <div class="badges" style="margin-top:20px">
+    <span class="badge b-neutral">Neutral</span><span class="badge b-success">Sent</span><span class="badge b-warning">Pending review</span>
+    <span class="badge b-error">Failed</span><span class="badge b-info">New</span>
+  </div>
+</section>
+
+<div class="proto" role="group" aria-label="Prototype controls">
+  <span>Glaze</span>
+  <button class="swatch g" style="background:#5b7cfa" data-glaze="cobalt" aria-pressed="true" aria-label="Cobalt glaze"></button>
+  <button class="swatch g" style="background:#8dbfae" data-glaze="celadon" aria-pressed="false" aria-label="Celadon glaze"></button>
+  <button class="swatch g" style="background:#e8743f" data-glaze="ember" aria-pressed="false" aria-label="Ember glaze"></button>
+  <button class="tbtn" id="theme" aria-pressed="false">Light theme</button>
+  <button class="tbtn" id="pause" aria-pressed="false">Pause motion</button>
+  <span class="stat" id="fps"></span>
+</div>
+
+<script>
+// Palette sheet
+(() => {
+  const css = getComputedStyle(document.documentElement);
+  const scale = document.getElementById('scale');
+  ['50','100','200','300','400','500','600','700','800','900','950'].forEach(s => {
+    const v = css.getPropertyValue('--stone-' + s).trim();
+    scale.insertAdjacentHTML('beforeend', `<div class="chip"><i style="background:${v}"></i><span><b>stone-${s}</b>${v}${s==='500'?' · clay':''}</span></div>`);
+  });
+  const roles = ['bg','surface','fg','muted','accent','accent-ink','accent-text','line-strong','success','warning','error','info'];
+  const draw = () => {
+    const c = getComputedStyle(document.documentElement);
+    document.getElementById('roles').innerHTML = roles.map(r => {
+      const v = c.getPropertyValue('--' + r).trim();
+      const hex = v.startsWith('var') ? '' : v;
+      return `<div class="chip"><i style="background:var(--${r})"></i><span><b>${r}</b>${hex}</span></div>`;
+    }).join('');
+  };
+  draw(); window.__drawRoles = draw;
+})();
+
+// Hero
+(() => {
+  const VERT = `attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}`;
+  const FRAG = `
+precision highp float;
+uniform vec2 uRes; uniform float uTime; uniform float uMorph; uniform float uFlip;
+uniform vec2 uA; uniform vec2 uB;
+uniform vec2 uMouse; uniform vec3 uClay; uniform vec3 uGlaze; uniform vec3 uBg; uniform float uLight; uniform vec2 uShift; uniform float uZoom;
+
+const float SX=.42, SY=.82;
+mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+float smin(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+float sdCap(vec3 p,vec3 a,vec3 b,float r){vec3 pa=p-a,ba=b-a;float h=clamp(dot(pa,ba)/dot(ba,ba),0.,1.);return length(pa-ba*h)-r;}
+float sdRing(vec3 p,vec2 R,float r){vec2 q=p.xy/R;float e=(length(q)-1.)*min(R.x,R.y);return length(vec2(e,p.z))-r;}
+float one(vec3 p){
+  float d=sdCap(p,vec3(0.,-.27,0.),vec3(0.,.27,0.),.075);
+  return smin(d,sdCap(p,vec3(0.,.27,0.),vec3(-.13,.16,0.),.062),.04);
+}
+float zero(vec3 p){return sdRing(p,vec2(.135,.25),.07);}  // stays inside its cell so glaze never bleeds
+float bitOf(float byte,float ix){return mod(floor(byte/exp2(7.-ix)),2.);}
+float cell(vec3 q,float ix,float iy){
+  vec3 p=q-vec3((ix-3.5)*SX,(.5-iy)*SY,0.);
+  float a=bitOf(iy<.5?uA.x:uA.y,ix), b=bitOf(iy<.5?uB.x:uB.y,ix);
+  float ch=abs(b-a);
+  float f=clamp(uFlip*1.8-ix/7.*.7-iy*.1,0.,1.); f=f*f*(3.-2.*f);
+  p.z+=sin(f*3.14159)*.22*ch;
+  p.xz*=rot(f*6.28318*ch);
+  return mix(zero(p),one(p),mix(a,b,f));
+}
+float map(vec3 p){
+  float t=uTime, m=uMorph, w=sin(m*3.14159);
+  vec3 q=p;
+  q.x+=w*.10*sin(p.y*3.+t*1.3);
+  q.y+=w*.10*sin(p.x*2.2+t*1.1);
+  float gx=q.x/SX+4., gy=-q.y/SY+1.;
+  float ix=clamp(floor(gx),0.,7.), iy=clamp(floor(gy),0.,1.);
+  float jx=clamp(ix+(fract(gx)<.5?-1.:1.),0.,7.);
+  float bits=min(cell(q,ix,iy),min(cell(q,jx,iy),cell(q,ix,1.-iy)));
+  vec3 b1=vec3(-.85+.12*sin(t*.7),.08*sin(t*.9),.08*cos(t*.6));
+  vec3 b2=vec3(.05*cos(t*.8),.05+.12*sin(t*.5),.1*sin(t*.7));
+  vec3 b3=vec3(.85+.1*sin(t*.6),-.06*cos(t*.8),-.05);
+  float blob=smin(length(q-b1)-.48,length(q-b2)-.58,.6);
+  blob=smin(blob,length(q-b3)-.45,.6);
+  float d=mix(bits,blob,smoothstep(0.,1.,m));
+  d+=.0015*sin(p.x*47.+p.y*23.)*sin(p.y*41.-p.z*19.);
+  return d;
+}
+// 1 = glazed, 0 = raw stoneware; glaze dissolves as the bits melt into one lump
+float glazeAt(vec3 p){
+  float t=uTime, m=uMorph, w=sin(m*3.14159);
+  vec3 q=p;
+  q.x+=w*.10*sin(p.y*3.+t*1.3);
+  q.y+=w*.10*sin(p.x*2.2+t*1.1);
+  float ix=clamp(floor(q.x/SX+4.),0.,7.), iy=clamp(floor(-q.y/SY+1.),0.,1.);
+  float a=bitOf(iy<.5?uA.x:uA.y,ix), b=bitOf(iy<.5?uB.x:uB.y,ix);
+  float f=clamp(uFlip*1.8-ix/7.*.7-iy*.1,0.,1.); f=f*f*(3.-2.*f);
+  return mix(a,b,f)*(1.-smoothstep(0.,.5,m));
+}
+vec3 nrm(vec3 p){vec2 e=vec2(.0012,-.0012);
+  return normalize(e.xyy*map(p+e.xyy)+e.yyx*map(p+e.yyx)+e.yxy*map(p+e.yxy)+e.xxx*map(p+e.xxx));}
+float ao(vec3 p,vec3 n){float o=0.,s=1.;for(int i=1;i<=4;i++){float h=.05*float(i);o+=(h-map(p+n*h))*s;s*=.6;}return clamp(1.-2.4*o,0.,1.);}
+float hash(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+float vnoise(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+  float n=dot(i,vec3(1.,57.,113.));
+  return mix(mix(mix(hash(vec2(n,0.)),hash(vec2(n+1.,0.)),f.x),mix(hash(vec2(n+57.,0.)),hash(vec2(n+58.,0.)),f.x),f.y),
+             mix(mix(hash(vec2(n+113.,0.)),hash(vec2(n+114.,0.)),f.x),mix(hash(vec2(n+170.,0.)),hash(vec2(n+171.,0.)),f.x),f.y),f.z);}
+
+void main(){
+  vec2 uv=(gl_FragCoord.xy-.5*uRes)/uRes.y;
+  vec2 ouv=uv-uShift;
+  // background in display space so it matches the CSS background exactly
+  vec3 col=uBg;
+  vec2 g=fract(uv*22.)-.5;
+  float dotm=smoothstep(.07,.03,length(g));
+  col+=vec3(.04)*dotm*(1.-uLight);
+  col-=vec3(.05)*dotm*uLight;
+  col=mix(col,pow(uClay,vec3(1./2.2)),.10*exp(-2.6*length(ouv*vec2(.7,1.2))));
+
+  vec3 ro=vec3(0.,0.,4.2), rd=normalize(vec3(ouv,-uZoom));
+  float ay=-.22+uMouse.x*.4+.12*sin(uTime*.23), ax=.10-uMouse.y*.2+.04*sin(uTime*.31);
+  ro.xz*=rot(ay); rd.xz*=rot(ay); ro.yz*=rot(ax); rd.yz*=rot(ax);
+
+  float t=0.; bool hit=false;
+  for(int i=0;i<100;i++){
+    float d=map(ro+rd*t);
+    if(d<.0008){hit=true;break;}
+    t+=min(d*.75,.2); if(t>9.)break;
+  }
+  if(hit){
+    vec3 p=ro+rd*t, n=nrm(p), v=-rd;
+    vec3 L1=normalize(vec3(-.5,.8,.55)), L2=normalize(vec3(.7,-.15,.45));
+    float wrap=.45;
+    float dif=clamp((dot(n,L1)+wrap)/(1.+wrap),0.,1.);
+    float fil=clamp(dot(n,L2)*.5+.5,0.,1.);
+    float spe=pow(clamp(dot(n,normalize(L1+v)),0.,1.),12.);
+    float fre=pow(1.-clamp(dot(n,v),0.,1.),2.5);
+    float occ=ao(p,n);
+    float tone=.88+.16*vnoise(p*6.)+.05*vnoise(p*24.);
+    float gz=glazeAt(p);
+    vec3 base=mix(uClay*tone,uGlaze*(.92+.08*tone),gz);
+    vec3 shade=mix(base*vec3(.40,.36,.34),base*.28,gz);
+    vec3 c=mix(shade,base,dif)*(.30+.70*occ);
+    c+=base*(.10+.10*uLight)*fil;
+    float gloss=pow(clamp(dot(n,normalize(L1+v)),0.,1.),60.);
+    c+=vec3(1.,.97,.94)*mix(spe*.07,gloss*.6+spe*.05,gz)*occ;  // raw clay is dry, glaze is glossy
+    c+=mix(base*fre*.18,mix(base,vec3(1.),.5)*fre*.3,gz);
+    c=1.-exp(-c*1.5);
+    col=pow(c,vec3(1./2.2));
+  }
+  col+=(hash(gl_FragCoord.xy+uTime)-.5)/255.;
+  gl_FragColor=vec4(col,1.);
+}`;
+
+  const hero = document.getElementById('hero');
+  const canvas = document.getElementById('clay');
+  const fpsEl = document.getElementById('fps');
+  const decodeEl = document.getElementById('decode');
+  const pauseBtn = document.getElementById('pause');
+  const themeBtn = document.getElementById('theme');
+  const root = document.documentElement;
+  const reduceMQ = matchMedia('(prefers-reduced-motion: reduce)');
+
+  themeBtn.addEventListener('click', () => {
+    const light = root.dataset.theme !== 'light';
+    root.dataset.theme = light ? 'light' : 'dark';
+    themeBtn.textContent = light ? 'Dark theme' : 'Light theme';
+    themeBtn.setAttribute('aria-pressed', String(light));
+    window.__drawRoles && window.__drawRoles();
+    window.__heroRedraw && window.__heroRedraw();
+  });
+
+  const gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'low-power', preserveDrawingBuffer: true });
+  if (!gl) { root.classList.add('no-webgl'); return; }
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
+  let prog;
+  try {
+    prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, VERT));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FRAG));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(prog));
+  } catch (e) { console.error(e); root.classList.add('no-webgl'); return; }
+  gl.useProgram(prog);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 3,-1, -1,3]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(prog, 'p');
+  gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  const U = {};
+  ['uRes','uTime','uMorph','uFlip','uA','uB','uMouse','uClay','uGlaze','uBg','uLight','uShift','uZoom'].forEach(n => U[n] = gl.getUniformLocation(prog, n));
+
+  const rgb = hex => [1,3,5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
+  const toLinear = hex => rgb(hex).map(v => Math.pow(v, 2.2));
+  let clay = toLinear('#8e8983');
+
+  let scale = Math.min(devicePixelRatio || 1, 1.5) * 0.85;
+  const resize = () => {
+    canvas.width = Math.max(1, Math.round(canvas.clientWidth * scale));
+    canvas.height = Math.max(1, Math.round(canvas.clientHeight * scale));
+    gl.viewport(0, 0, canvas.width, canvas.height);
+  };
+  const layout = () => {
+    const a = canvas.clientWidth / canvas.clientHeight;
+    return a > 1.15
+      ? { shift: [Math.min(0.29 * a, 0.6), 0.02], zoom: 0.95 }
+      : { shift: [0, 0.22], zoom: Math.max(0.42, Math.min(0.9, 0.92 * a)) };
+  };
+
+  // Bits spell "ioclay" in ASCII, two letters at a time, then melt into clay and reform.
+  const W = { io: [105, 111], cl: [99, 108], ay: [97, 121] };
+  const ease = x => x * x * (3 - 2 * x);
+  const LOOP = 14.4;
+  const stateAt = s => {
+    const c = s % LOOP;
+    if (c < 2.5)  return { A: W.io, B: W.io, flip: 0, m: 0, word: 'io' };
+    if (c < 3.7)  return { A: W.io, B: W.cl, flip: (c - 2.5) / 1.2, m: 0, word: 'cl' };
+    if (c < 5.7)  return { A: W.cl, B: W.cl, flip: 0, m: 0, word: 'cl' };
+    if (c < 6.9)  return { A: W.cl, B: W.ay, flip: (c - 5.7) / 1.2, m: 0, word: 'ay' };
+    if (c < 8.9)  return { A: W.ay, B: W.ay, flip: 0, m: 0, word: 'ay' };
+    if (c < 10.9) return { A: W.ay, B: W.ay, flip: 0, m: ease((c - 8.9) / 2), word: null };
+    if (c < 12.4) return { A: W.io, B: W.io, flip: 0, m: 1, word: null };
+    return { A: W.io, B: W.io, flip: 0, m: 1 - ease((c - 12.4) / 2), word: 'io' };
+  };
+  const bin = n => n.toString(2).padStart(8, '0');
+  let lastWord = '';
+  const showWord = st => {
+    const key = st.word || '';
+    if (key === lastWord) return; lastWord = key;
+    if (!st.word) { decodeEl.style.opacity = 0; return; }
+    const w = W[st.word];
+    decodeEl.innerHTML = `${bin(w[0])} ${bin(w[1])} → <b>“${st.word}”</b>`;
+    decodeEl.style.opacity = 1;
+  };
+
+  let mouse = [0, 0], target = [0, 0];
+  if (matchMedia('(pointer: fine)').matches) {
+    addEventListener('pointermove', e => { target = [e.clientX / innerWidth * 2 - 1, e.clientY / innerHeight * 2 - 1]; }, { passive: true });
+  }
+
+  let clock = 0, last = 0, raf = 0, visible = true, userPaused = false, avg = 16, frames = 0;
+  const draw = (time, st) => {
+    const L = layout();
+    const light = root.dataset.theme === 'light';
+    const cs = getComputedStyle(root);
+    const bg = rgb(cs.getPropertyValue('--bg').trim());
+    const glaze = toLinear(cs.getPropertyValue('--glaze').trim() || '#5b7cfa');
+    gl.uniform3f(U.uGlaze, glaze[0], glaze[1], glaze[2]);
+    gl.uniform2f(U.uRes, canvas.width, canvas.height);
+    gl.uniform1f(U.uTime, time);
+    gl.uniform1f(U.uMorph, st.m);
+    gl.uniform1f(U.uFlip, st.flip);
+    gl.uniform2f(U.uA, st.A[0], st.A[1]);
+    gl.uniform2f(U.uB, st.B[0], st.B[1]);
+    gl.uniform2f(U.uMouse, mouse[0], mouse[1]);
+    gl.uniform3f(U.uClay, clay[0], clay[1], clay[2]);
+    gl.uniform3f(U.uBg, bg[0], bg[1], bg[2]);
+    gl.uniform1f(U.uLight, light ? 1 : 0);
+    gl.uniform2f(U.uShift, L.shift[0], L.shift[1]);
+    gl.uniform1f(U.uZoom, L.zoom);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    showWord(st);
+  };
+  const frame = now => {
+    const dt = last ? Math.min((now - last) / 1000, 0.1) : 0; last = now;
+    clock += dt;
+    mouse = mouse.map((m, i) => m + (target[i] - m) * 0.05);
+    draw(clock, stateAt(clock));
+    avg = avg * 0.9 + dt * 1000 * 0.1;
+    if (++frames % 30 === 0) {
+      fpsEl.textContent = Math.round(1000 / avg) + ' fps';
+      if (avg > 24 && scale > 0.45) { scale -= 0.1; resize(); }
+    }
+    raf = requestAnimationFrame(frame);
+  };
+  const shouldRun = () => visible && !userPaused && !reduceMQ.matches && !document.hidden;
+  function update() {
+    cancelAnimationFrame(raf); raf = 0; last = 0;
+    if (shouldRun()) raf = requestAnimationFrame(frame);
+    else { draw(clock || 1, stateAt(clock || 1)); fpsEl.textContent = 'paused'; }
+  }
+
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; update(); }).observe(hero);
+  document.addEventListener('visibilitychange', update);
+  reduceMQ.addEventListener('change', update);
+  addEventListener('resize', () => { resize(); if (!raf) update(); });
+  pauseBtn.addEventListener('click', () => {
+    userPaused = !userPaused;
+    pauseBtn.setAttribute('aria-pressed', String(userPaused));
+    pauseBtn.textContent = userPaused ? 'Play motion' : 'Pause motion';
+    update();
+  });
+  document.querySelectorAll('.proto .swatch.g').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.proto .swatch.g').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    root.dataset.glaze = b.dataset.glaze;
+    window.__drawRoles && window.__drawRoles();
+    if (!raf) update();
+  }));
+
+  window.__heroRedraw = () => { if (!raf) update(); };
+  resize(); update();
+})();
+</script>
+</body>
+</html>

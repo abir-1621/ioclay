@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "siteDescription": "ioclayは、世界中の企業に向けてAIシステム、業務自動化、スタートアップのプロダクトを開発しています。バングラデシュを拠点に、お客様のタイムゾーンで働く経験豊富なエンジニアリングチームです。",
+    "titleSuffix": "ioclay",
+    "ogTagline": "1と0から、あらゆるものをかたちに。"
+  },
+  "common": {
+    "skipToContent": "本文へスキップ",
+    "menu": "メニュー",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "close": "閉じる",
+    "language": "言語",
+    "chooseLanguage": "言語を選択",
+    "theme": "テーマ",
+    "switchToLight": "ライトテーマに切り替え",
+    "switchToDark": "ダークテーマに切り替え",
+    "home": "ホーム",
+    "breadcrumb": "パンくずリスト",
+    "learnMore": "詳しく見る",
+    "learnMoreAbout": "{name}について詳しく見る",
+    "readMore": "続きを読む",
+    "viewAll": "すべて見る",
+    "startProject": "プロジェクトを相談する",
+    "forStartups": "スタートアップの方へ",
+    "bookCall": "面談を予約する",
+    "contactUs": "お問い合わせ",
+    "next": "次へ",
+    "previous": "前へ",
+    "comingSoon": "近日公開",
+    "loading": "読み込み中",
+    "required": "必須",
+    "optional": "任意",
+    "pauseMotion": "アニメーションを一時停止",
+    "playMotion": "アニメーションを再生",
+    "opensInNewTab": "新しいタブで開きます"
+  },
+  "nav": {
+    "primary": "メインナビゲーション",
+    "services": "サービス",
+    "servicesOverview": "すべてのサービス",
+    "ai": "ビジネス向けAI",
+    "aiShort": "戦略、AIエージェント、ナレッジシステム、AIプロダクト。",
+    "automation": "業務自動化",
+    "automationShort": "プロセス、システム連携、データパイプライン、社内ツール。",
+    "startups": "スタートアップ",
+    "startupsShort": "開発パートナー、投資家向け準備、ioclay Ventures。",
+    "industries": "業界",
+    "work": "実績",
+    "insights": "インサイト",
+    "about": "会社概要",
+    "careers": "採用情報",
+    "contact": "お問い合わせ",
+    "search": "検索"
+  },
+  "footer": {
+    "tagline": "1と0から、あらゆるものをかたちに。",
+    "summary": "世界中の企業に向けたAI、業務自動化、スタートアップ開発。本社はバングラデシュ。",
+    "company": "会社",
+    "services": "サービス",
+    "startups": "スタートアップ",
+    "legal": "法的情報",
+    "offices": "拠点",
+    "follow": "フォロー",
+    "newsletter": {
+      "title": "フィールドノート",
+      "description": "AIと自動化について役立つ記事を公開したときに、短いメールをお届けします。多くても月に1回です。",
+      "emailLabel": "勤務先のメールアドレス",
+      "submit": "登録する",
+      "success": "ご登録ありがとうございます。",
+      "error": "うまくいきませんでした。しばらくしてからもう一度お試しください。",
+      "invalid": "有効なメールアドレスを入力してください。",
+      "privacy": "メールアドレスはニュースレターの配信にのみ使用します。いつでも配信停止できます。"
+    },
+    "rights": "© {year} ioclay. All rights reserved.",
+    "cookieSettings": "Cookie設定"
+  },
+  "offices": { "dhaka": "バングラデシュ・ダッカ", "dhakaCity": "ダッカ", "hq": "本社" },
+  "contact": {
+    "form": { "honeypot": "この欄は空のままにしてください" },
+    "offices": { "localTime": "{city}の現地時刻" }
+  },
+  "consent": {
+    "title": "Cookieとアクセス解析",
+    "body": "言語とテーマの設定を記憶するために、必要最小限の保存領域を使用します。ご同意いただいた場合のみ、Cookieを使わないプライバシーに配慮したアクセス解析も使用します。設定はいつでも変更できます。",
+    "accept": "アクセス解析を許可",
+    "reject": "必須のみ",
+    "policy": "Cookieポリシー"
+  },
+  "errors": {
+    "notFound": {
+      "meta": "ページが見つかりません",
+      "title": "このページは存在しないか、移動しました。",
+      "body": "アドレスをご確認いただくか、以下のページからお探しください。",
+      "home": "ホームへ戻る",
+      "contact": "お問い合わせ"
+    },
+    "server": {
+      "title": "サーバー側で問題が発生しました。",
+      "body": "担当者に通知されました。しばらくしてからもう一度お試しください。",
+      "retry": "再試行",
+      "home": "ホームへ戻る"
+    }
+  }
+}

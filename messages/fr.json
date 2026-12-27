@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "siteDescription": "ioclay conçoit des systèmes d’IA, de l’automatisation et des produits pour startups, pour des entreprises du monde entier. Une ingénierie expérimentée depuis le Bangladesh, dans votre fuseau horaire.",
+    "titleSuffix": "ioclay",
+    "ogTagline": "Avec des 1 et des 0, nous façonnons tout."
+  },
+  "common": {
+    "skipToContent": "Aller au contenu",
+    "menu": "Menu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "close": "Fermer",
+    "language": "Langue",
+    "chooseLanguage": "Choisir la langue",
+    "theme": "Thème",
+    "switchToLight": "Passer au thème clair",
+    "switchToDark": "Passer au thème sombre",
+    "home": "Accueil",
+    "breadcrumb": "Fil d’Ariane",
+    "learnMore": "En savoir plus",
+    "learnMoreAbout": "En savoir plus sur {name}",
+    "readMore": "Lire la suite",
+    "viewAll": "Tout voir",
+    "startProject": "Lancer un projet",
+    "forStartups": "Pour les startups",
+    "bookCall": "Réserver un appel",
+    "contactUs": "Nous contacter",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "comingSoon": "Bientôt disponible",
+    "loading": "Chargement",
+    "required": "obligatoire",
+    "optional": "facultatif",
+    "pauseMotion": "Mettre l’animation en pause",
+    "playMotion": "Lire l’animation",
+    "opensInNewTab": "s’ouvre dans un nouvel onglet"
+  },
+  "nav": {
+    "primary": "Navigation principale",
+    "services": "Services",
+    "servicesOverview": "Tous les services",
+    "ai": "IA pour l’entreprise",
+    "aiShort": "Stratégie, agents, systèmes de connaissances et produits d’IA.",
+    "automation": "Automatisation",
+    "automationShort": "Processus, intégrations, pipelines de données et outils internes.",
+    "startups": "Startups",
+    "startupsShort": "Partenaire de développement, préparation aux investisseurs et ioclay Ventures.",
+    "industries": "Secteurs",
+    "work": "Réalisations",
+    "insights": "Analyses",
+    "about": "À propos",
+    "careers": "Carrières",
+    "contact": "Contact",
+    "search": "Recherche"
+  },
+  "footer": {
+    "tagline": "Avec des 1 et des 0, nous façonnons tout.",
+    "summary": "IA, automatisation et ingénierie pour startups, pour des entreprises du monde entier. Siège au Bangladesh.",
+    "company": "Entreprise",
+    "services": "Services",
+    "startups": "Startups",
+    "legal": "Mentions légales",
+    "offices": "Bureaux",
+    "follow": "Suivre",
+    "newsletter": {
+      "title": "Notes de terrain",
+      "description": "Un e-mail court quand nous publions quelque chose d’utile sur l’IA et l’automatisation. Au plus une fois par mois.",
+      "emailLabel": "E-mail professionnel",
+      "submit": "S’abonner",
+      "success": "Merci, vous êtes inscrit.",
+      "error": "Cela n’a pas fonctionné. Veuillez réessayer dans un instant.",
+      "invalid": "Veuillez saisir une adresse e-mail valide.",
+      "privacy": "Nous utilisons votre e-mail uniquement pour la newsletter. Désinscription à tout moment."
+    },
+    "rights": "© {year} ioclay. Tous droits réservés.",
+    "cookieSettings": "Paramètres des cookies"
+  },
+  "offices": { "dhaka": "Dacca, Bangladesh", "dhakaCity": "Dacca", "hq": "Siège" },
+  "contact": {
+    "form": { "honeypot": "Laissez ce champ vide" },
+    "offices": { "localTime": "Heure locale à {city}" }
+  },
+  "consent": {
+    "title": "Cookies et statistiques",
+    "body": "Nous utilisons un stockage essentiel pour retenir votre langue et votre thème. Avec votre accord, nous utilisons aussi des statistiques respectueuses de la vie privée, sans cookies. Vous pouvez changer d’avis à tout moment.",
+    "accept": "Autoriser les statistiques",
+    "reject": "Essentiel uniquement",
+    "policy": "Politique relative aux cookies"
+  },
+  "errors": {
+    "notFound": {
+      "meta": "Page introuvable",
+      "title": "Cette page n’existe pas, ou elle a été déplacée.",
+      "body": "Vérifiez l’adresse, ou repartez de l’une de ces pages.",
+      "home": "Aller à l’accueil",
+      "contact": "Nous contacter"
+    },
+    "server": {
+      "title": "Un problème est survenu de notre côté.",
+      "body": "Nous avons été prévenus. Veuillez réessayer dans un instant.",
+      "retry": "Réessayer",
+      "home": "Aller à l’accueil"
+    }
+  }
+}

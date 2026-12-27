@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "siteDescription": "ioclay entwickelt KI-Systeme, Automatisierung und Startup-Produkte für Unternehmen weltweit. Erfahrenes Engineering aus Bangladesch, in Ihrer Zeitzone.",
+    "titleSuffix": "ioclay",
+    "ogTagline": "Aus 1 und 0 formen wir alles."
+  },
+  "common": {
+    "skipToContent": "Zum Inhalt springen",
+    "menu": "Menü",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "close": "Schließen",
+    "language": "Sprache",
+    "chooseLanguage": "Sprache wählen",
+    "theme": "Darstellung",
+    "switchToLight": "Zum hellen Design wechseln",
+    "switchToDark": "Zum dunklen Design wechseln",
+    "home": "Startseite",
+    "breadcrumb": "Brotkrumennavigation",
+    "learnMore": "Mehr erfahren",
+    "learnMoreAbout": "Mehr über {name}",
+    "readMore": "Weiterlesen",
+    "viewAll": "Alle ansehen",
+    "startProject": "Projekt starten",
+    "forStartups": "Für Startups",
+    "bookCall": "Gespräch buchen",
+    "contactUs": "Kontakt aufnehmen",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "comingSoon": "Demnächst",
+    "loading": "Wird geladen",
+    "required": "Pflichtfeld",
+    "optional": "optional",
+    "pauseMotion": "Animation anhalten",
+    "playMotion": "Animation abspielen",
+    "opensInNewTab": "öffnet in neuem Tab"
+  },
+  "nav": {
+    "primary": "Hauptnavigation",
+    "services": "Leistungen",
+    "servicesOverview": "Alle Leistungen",
+    "ai": "KI für Unternehmen",
+    "aiShort": "Strategie, Agenten, Wissenssysteme und KI-Produkte.",
+    "automation": "Automatisierung",
+    "automationShort": "Prozesse, Integrationen, Datenpipelines und interne Tools.",
+    "startups": "Startups",
+    "startupsShort": "Build-Partner, Investor Readiness und ioclay Ventures.",
+    "industries": "Branchen",
+    "work": "Projekte",
+    "insights": "Insights",
+    "about": "Über uns",
+    "careers": "Karriere",
+    "contact": "Kontakt",
+    "search": "Suche"
+  },
+  "footer": {
+    "tagline": "Aus 1 und 0 formen wir alles.",
+    "summary": "KI, Automatisierung und Startup-Engineering für Unternehmen weltweit. Hauptsitz in Bangladesch.",
+    "company": "Unternehmen",
+    "services": "Leistungen",
+    "startups": "Startups",
+    "legal": "Rechtliches",
+    "offices": "Standorte",
+    "follow": "Folgen",
+    "newsletter": {
+      "title": "Field Notes",
+      "description": "Eine kurze E-Mail, wenn wir etwas Nützliches über KI und Automatisierung veröffentlichen. Höchstens einmal im Monat.",
+      "emailLabel": "Geschäftliche E-Mail",
+      "submit": "Abonnieren",
+      "success": "Danke, Sie sind angemeldet.",
+      "error": "Das hat nicht funktioniert. Bitte versuchen Sie es gleich noch einmal.",
+      "invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "privacy": "Wir nutzen Ihre E-Mail nur für den Newsletter. Abmeldung jederzeit möglich."
+    },
+    "rights": "© {year} ioclay. Alle Rechte vorbehalten.",
+    "cookieSettings": "Cookie-Einstellungen"
+  },
+  "offices": { "dhaka": "Dhaka, Bangladesch", "dhakaCity": "Dhaka", "hq": "Hauptsitz" },
+  "contact": {
+    "form": { "honeypot": "Dieses Feld leer lassen" },
+    "offices": { "localTime": "Ortszeit in {city}" }
+  },
+  "consent": {
+    "title": "Cookies und Analyse",
+    "body": "Wir speichern nur das Nötigste, um Sprache und Darstellung zu merken. Mit Ihrer Erlaubnis nutzen wir zusätzlich eine datenschutzfreundliche Analyse ohne Cookies. Sie können das jederzeit ändern.",
+    "accept": "Analyse erlauben",
+    "reject": "Nur notwendige",
+    "policy": "Cookie-Richtlinie"
+  },
+  "errors": {
+    "notFound": {
+      "meta": "Seite nicht gefunden",
+      "title": "Diese Seite gibt es nicht, oder sie wurde verschoben.",
+      "body": "Prüfen Sie die Adresse oder starten Sie auf einer dieser Seiten neu.",
+      "home": "Zur Startseite",
+      "contact": "Kontakt aufnehmen"
+    },
+    "server": {
+      "title": "Bei uns ist etwas schiefgelaufen.",
+      "body": "Wir wurden benachrichtigt. Bitte versuchen Sie es gleich noch einmal.",
+      "retry": "Erneut versuchen",
+      "home": "Zur Startseite"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "siteDescription": "ioclay crea sistemas de IA, automatización y productos para startups para empresas de todo el mundo. Ingeniería sénior desde Bangladés, en tu zona horaria.",
+    "titleSuffix": "ioclay",
+    "ogTagline": "Con unos y ceros, damos forma a todo."
+  },
+  "common": {
+    "skipToContent": "Saltar al contenido",
+    "menu": "Menú",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "close": "Cerrar",
+    "language": "Idioma",
+    "chooseLanguage": "Elegir idioma",
+    "theme": "Tema",
+    "switchToLight": "Cambiar a tema claro",
+    "switchToDark": "Cambiar a tema oscuro",
+    "home": "Inicio",
+    "breadcrumb": "Ruta de navegación",
+    "learnMore": "Más información",
+    "learnMoreAbout": "Más información sobre {name}",
+    "readMore": "Seguir leyendo",
+    "viewAll": "Ver todo",
+    "startProject": "Iniciar un proyecto",
+    "forStartups": "Para startups",
+    "bookCall": "Reservar una llamada",
+    "contactUs": "Contactar",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "comingSoon": "Próximamente",
+    "loading": "Cargando",
+    "required": "obligatorio",
+    "optional": "opcional",
+    "pauseMotion": "Pausar animación",
+    "playMotion": "Reproducir animación",
+    "opensInNewTab": "se abre en una pestaña nueva"
+  },
+  "nav": {
+    "primary": "Navegación principal",
+    "services": "Servicios",
+    "servicesOverview": "Todos los servicios",
+    "ai": "IA para empresas",
+    "aiShort": "Estrategia, agentes, sistemas de conocimiento y productos de IA.",
+    "automation": "Automatización",
+    "automationShort": "Procesos, integraciones, pipelines de datos y herramientas internas.",
+    "startups": "Startups",
+    "startupsShort": "Socio de desarrollo, preparación para inversores e ioclay Ventures.",
+    "industries": "Sectores",
+    "work": "Proyectos",
+    "insights": "Artículos",
+    "about": "Nosotros",
+    "careers": "Empleo",
+    "contact": "Contacto",
+    "search": "Buscar"
+  },
+  "footer": {
+    "tagline": "Con unos y ceros, damos forma a todo.",
+    "summary": "IA, automatización e ingeniería para startups, para empresas de todo el mundo. Con sede en Bangladés.",
+    "company": "Empresa",
+    "services": "Servicios",
+    "startups": "Startups",
+    "legal": "Legal",
+    "offices": "Oficinas",
+    "follow": "Síguenos",
+    "newsletter": {
+      "title": "Notas de campo",
+      "description": "Un correo breve cuando publicamos algo útil sobre IA y automatización. Como máximo una vez al mes.",
+      "emailLabel": "Correo de trabajo",
+      "submit": "Suscribirse",
+      "success": "Gracias, ya estás suscrito.",
+      "error": "No ha funcionado. Inténtalo de nuevo en un momento.",
+      "invalid": "Introduce un correo electrónico válido.",
+      "privacy": "Solo usamos tu correo para enviarte el boletín. Puedes darte de baja cuando quieras."
+    },
+    "rights": "© {year} ioclay. Todos los derechos reservados.",
+    "cookieSettings": "Configuración de cookies"
+  },
+  "offices": { "dhaka": "Daca, Bangladés", "dhakaCity": "Daca", "hq": "Sede central" },
+  "contact": {
+    "form": { "honeypot": "Deja este campo vacío" },
+    "offices": { "localTime": "Hora local en {city}" }
+  },
+  "consent": {
+    "title": "Cookies y analítica",
+    "body": "Usamos almacenamiento esencial para recordar tu idioma y tema. Con tu permiso, también usamos analítica respetuosa con la privacidad y sin cookies. Puedes cambiarlo cuando quieras.",
+    "accept": "Permitir analítica",
+    "reject": "Solo esenciales",
+    "policy": "Política de cookies"
+  },
+  "errors": {
+    "notFound": {
+      "meta": "Página no encontrada",
+      "title": "Esta página no existe o se ha movido.",
+      "body": "Revisa la dirección o vuelve a empezar desde una de estas páginas.",
+      "home": "Ir al inicio",
+      "contact": "Contactar"
+    },
+    "server": {
+      "title": "Algo ha fallado por nuestra parte.",
+      "body": "Ya lo sabemos. Inténtalo de nuevo en un momento.",
+      "retry": "Reintentar",
+      "home": "Ir al inicio"
+    }
+  }
+}
